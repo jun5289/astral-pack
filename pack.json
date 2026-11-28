@@ -2,11 +2,11 @@
   "packName": "ASTRAL CLASS",
   "packVersion": "0.17.9",
   "minecraft": "1.21.1",
-  "fabricLoader": "0.16.10",
+  "fabricLoader": "0.20.1",
   "javaArgs": "-Xmx6G -Xms2G",
   "server": {
-    "name": "ASTRAL 서버",
-    "address": "서버주소를_여기에.example.com:25565"
+    "name": "SSTEAM 서버",
+    "address": "steambang11.duckdns.org"
   },
   "baseUrl": "https://raw.githubusercontent.com/jun5289/astral-pack/main/files/",
   "managedDirs": [
