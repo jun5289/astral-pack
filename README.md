@@ -12,3 +12,7 @@ ASTRAL 실행기가 이 저장소의 `manifest.json`을 읽어 플레이어 PC�
 
 ## 플레이어 다운로드
 실행기: https://github.com/jun5289/astral-pack/raw/main/download/ASTRAL-Launcher.zip
+
+## 서버 버킷
+서버용: https://github.com/jun5289/astral-pack/raw/main/download/ASTRAL-Server.zip
+(start.bat 실행 시 서버용 모드만 자동 업데이트, 월드/설정은 건드리지 않음 — 자세한 내용은 zip 안 서버_사용법.txt)

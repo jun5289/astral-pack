@@ -25,6 +25,10 @@
     "exclude": [
       "astral-class-",
       "ai-jobs-"
+    ],
+    "clientOnly": [
+      "main-menu-credits-",
+      "journeymap-webmap-"
     ]
   }
 }
