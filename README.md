@@ -9,3 +9,6 @@ ASTRAL 실행기가 이 저장소의 `manifest.json`을 읽어 플레이어 PC�
 - `manifest.json` — packtool 이 자동 생성
 
 업데이트: 모드 수정 → `astral-packtool.exe` 더블클릭 → GitHub Desktop 에서 Commit → Push
+
+## 플레이어 다운로드
+실행기: https://github.com/jun5289/astral-pack/raw/main/download/ASTRAL-Launcher.zip
