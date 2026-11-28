@@ -1,1 +1,11 @@
-# astral-pack
+# ASTRAL CLASS 업데이트 저장소
+
+ASTRAL 실행기가 이 저장소의 `manifest.json`을 읽어 플레이어 PC를 자동 업데이트합니다.
+
+- `pack.json` — 팩 설정 (버전, 서버 주소, Fabric 버전, CurseForge 인스턴스 경로)
+- `notice.txt` — 실행기에 표시되는 공지/패치 노트
+- `files/` — 직접 올리는 파일 (ASTRAL CLASS jar, 기본 config)
+- `auto/` — packtool 이 자동 생성 (직접 수정 금지)
+- `manifest.json` — packtool 이 자동 생성
+
+업데이트: 모드 수정 → `astral-packtool.exe` 더블클릭 → GitHub Desktop 에서 Commit → Push
