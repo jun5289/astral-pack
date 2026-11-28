@@ -1,9 +1,9 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.17.9",
+  "packVersion": "0.17.10",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
-  "notice": "0.17.9 업데이트\n\n- 헤르메스 요리 능력 조정\n- 아테나 골렘: R키로 소환/해제",
+  "notice": "0.17.10 업데이트 (11/28)\n\n[수정]\n- 게임 실행 시 Relics 크래시 수정\n- 서버 렉 개선\n\n[안내]\n- 접속 시 한글 리소스팩이 자동 적용됩니다",
   "javaArgs": "-Xmx6G -Xms2G",
   "server": {
     "name": "SSTEAM 서버",
