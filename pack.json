@@ -23,7 +23,8 @@
   "importMods": {
     "from": "C:\\Users\\User\\curseforge\\minecraft\\Instances\\SSTEAM 1.9\\mods",
     "exclude": [
-      "astral-class-"
+      "astral-class-",
+      "ai-jobs-"
     ]
   }
 }
