@@ -293,10 +293,10 @@
       "size": 646740
     },
     {
-      "path": "mods/emerald-economy-0.6.3.jar",
-      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/main/auto/mods/emerald-economy-0.6.3.jar",
-      "sha256": "a7b9a768564a6f5fb67ec493de125979a1d25f09116154070e76fcc1c173f4f3",
-      "size": 16850602
+      "path": "mods/emerald-economy-0.6.4.jar",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/main/auto/mods/emerald-economy-0.6.4.jar",
+      "sha256": "c7c308824b57ae12c519976af8112662a52093c1f13451be6ee53747efb92565",
+      "size": 16860424
     },
     {
       "path": "mods/endrem-fabric-1.21.X-6.0.2.jar",
