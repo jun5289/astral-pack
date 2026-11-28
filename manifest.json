@@ -35,7 +35,8 @@
       "path": "mods/CrashAssistant-fabric-1.20.2-1.21.4-1.11.9.jar",
       "url": "https://cdn.modrinth.com/data/ix1qq8Ux/versions/zQgwgqgH/CrashAssistant-fabric-1.20.2-1.21.4-1.11.9.jar",
       "sha256": "51b85002531ea5c73712b9bbf029df35aee87d9041f42ce58f82b3991f489518",
-      "size": 3170746
+      "size": 3170746,
+      "side": "client"
     },
     {
       "path": "mods/Debugify-1.21.1+1.0.jar",
@@ -89,7 +90,8 @@
       "path": "mods/ImmediatelyFast-Fabric-1.6.10+1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/yHztKxR5/ImmediatelyFast-Fabric-1.6.10%2B1.21.1.jar",
       "sha256": "211a6784185e9a5e7f631c38de35c580a8b88b2f30eb6850216497bbaefc7cf9",
-      "size": 342770
+      "size": 342770,
+      "side": "client"
     },
     {
       "path": "mods/Kilt-21.1.19.jar",
@@ -134,16 +136,17 @@
       "size": 337989
     },
     {
-      "path": "mods/ai-jobs-0.17.9.jar",
-      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/main/files/mods/ai-jobs-0.17.9.jar",
-      "sha256": "4ee5055d048070e089313e911aeeb919c42f81c3e709c474ddc222d1c8fd6d75",
-      "size": 102728144
+      "path": "mods/ai-jobs-0.17.10.jar",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/main/files/mods/ai-jobs-0.17.10.jar",
+      "sha256": "4172d45efd08e6585c6d105e0472161af09a926f81129ca6aca6573bce2ce964",
+      "size": 101472367
     },
     {
       "path": "mods/animatica-0.6.1+1.21.jar",
       "url": "https://cdn.modrinth.com/data/PRN43VSY/versions/LHBm6fEV/animatica-0.6.1%2B1.21.jar",
       "sha256": "dd46dd3e1d78e5874ad8723b177c4b1f7bf19cb5954e47c1021f388e6104947c",
-      "size": 71502
+      "size": 71502,
+      "side": "client"
     },
     {
       "path": "mods/architectury-13.0.11-fabric.jar",
@@ -173,13 +176,15 @@
       "path": "mods/bettermounthud-1.2.4.jar",
       "url": "https://cdn.modrinth.com/data/kqJFAPU9/versions/yyJushgo/bettermounthud-1.2.4.jar",
       "sha256": "5b410574728e30edc4732d3a4d4cfa7dfce954424a866459565acc6056d57547",
-      "size": 21013
+      "size": 21013,
+      "side": "client"
     },
     {
       "path": "mods/capes-1.5.4+1.21-fabric.jar",
       "url": "https://cdn.modrinth.com/data/89Wsn8GD/versions/6SzVPVR4/capes-1.5.4%2B1.21-fabric.jar",
       "sha256": "ed7f2384319bd2e4804713a98d3bfd081c2f701f57db3629d3991dd22c138351",
-      "size": 77572
+      "size": 77572,
+      "side": "client"
     },
     {
       "path": "mods/cardinal-components-api-6.1.3.jar",
@@ -191,7 +196,8 @@
       "path": "mods/citresewn-1.2.2+1.21.jar",
       "url": "https://cdn.modrinth.com/data/otVJckYQ/versions/JUnP9V1A/citresewn-1.2.2%2B1.21.jar",
       "sha256": "27f960a57597539cb8dfdd7a926268a123177322b14bea113415a56825c01776",
-      "size": 396723
+      "size": 396723,
+      "side": "client"
     },
     {
       "path": "mods/cloth-config-15.0.140-fabric.jar",
@@ -203,7 +209,8 @@
       "path": "mods/continuity-3.0.0+1.21.jar",
       "url": "https://cdn.modrinth.com/data/1IjD5062/versions/kSPJ4hQv/continuity-3.0.0%2B1.21.jar",
       "sha256": "99fd46b834874d167ea2349a9a72947cbfa7192f927aa99bbeb4b0637aa208d4",
-      "size": 1014044
+      "size": 1014044,
+      "side": "client"
     },
     {
       "path": "mods/corndelight-1.21-1.0.0.jar",
@@ -251,7 +258,8 @@
       "path": "mods/cwb-fabric-3.0.0+mc1.21.jar",
       "url": "https://cdn.modrinth.com/data/ETlrkaYF/versions/m350hyy8/cwb-fabric-3.0.0%2Bmc1.21.jar",
       "sha256": "5a04b0616632f74ca2f0406d8b73bca8639b8f8f67836621d19502d7e5d660cc",
-      "size": 81288
+      "size": 81288,
+      "side": "client"
     },
     {
       "path": "mods/diegesis-fabric-1.21.1-1.0.0-beta.10.jar",
@@ -275,7 +283,8 @@
       "path": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
       "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/GBH14HiF/dynamic-fps-3.11.4%2Bminecraft-1.21.0-fabric.jar",
       "sha256": "f66b13835282603bd6f8902faa5142e1311bb6393496b04a5df7008415b2fdf8",
-      "size": 217532
+      "size": 217532,
+      "side": "client"
     },
     {
       "path": "mods/e4mc-fabric-6.1.1.jar",
@@ -305,19 +314,22 @@
       "path": "mods/entity_model_features-3.2.4-1.21-fabric.jar",
       "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/NLDNY8vg/entity_model_features-3.2.4-1.21-fabric.jar",
       "sha256": "3c3f800b4bf911a158435c36dac0cf4176bec36d837c0696fdfae39d7ec5f976",
-      "size": 565280
+      "size": 565280,
+      "side": "client"
     },
     {
       "path": "mods/entity_texture_features_1.21-fabric-7.1.jar",
       "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/udcdeUXw/entity_texture_features_1.21-fabric-7.1.jar",
       "sha256": "d1b54ad6fd34eaf7187fb62556f2c5cacdc2ea3023a6217e3b2d823285aea148",
-      "size": 745421
+      "size": 745421,
+      "side": "client"
     },
     {
       "path": "mods/entityculling-fabric-1.10.2-mc1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/FX8eJJiJ/entityculling-fabric-1.10.2-mc1.21.1.jar",
       "sha256": "2a1f8ef04d09bdbda1930aaf6324c6040eaa776abc33853180def517a986e74a",
-      "size": 1592870
+      "size": 1592870,
+      "side": "client"
     },
     {
       "path": "mods/fabric-api-0.116.14+1.21.1.jar",
@@ -335,19 +347,22 @@
       "path": "mods/fabricskyboxes-0.7.4+mc1.21.jar",
       "url": "https://cdn.modrinth.com/data/YBz7DOs8/versions/yhQrKNAJ/fabricskyboxes-0.7.4%2Bmc1.21.jar",
       "sha256": "2f5ac4450a5ba163946aa73fe84f989f99f0b216d7703a38bd9e75f630571efd",
-      "size": 206127
+      "size": 206127,
+      "side": "client"
     },
     {
       "path": "mods/fabrishot-1.14.1.jar",
       "url": "https://cdn.modrinth.com/data/3qsfQtE9/versions/HfdXLVRy/fabrishot-1.14.1.jar",
       "sha256": "5fb631325b1c90be35ae40ff0cec200193eea8adec968f8c0a0181df6a86611a",
-      "size": 51708
+      "size": 51708,
+      "side": "client"
     },
     {
       "path": "mods/fastquit-3.0.0+1.20.6.jar",
       "url": "https://cdn.modrinth.com/data/x1hIzbuY/versions/dIGKewCo/fastquit-3.0.0%2B1.20.6.jar",
       "sha256": "313369c36d3f63d42c01851eaba903f726b5f81a08b432aa6ec8590658625c74",
-      "size": 58822
+      "size": 58822,
+      "side": "client"
     },
     {
       "path": "mods/ferritecore-7.0.3-fabric.jar",
@@ -365,7 +380,8 @@
       "path": "mods/fsb-interop-1.4.0+mc1.21-build.54.jar",
       "url": "https://cdn.modrinth.com/data/HpdHOPOp/versions/A3n8pliV/fsb-interop-1.4.0%2Bmc1.21-build.54.jar",
       "sha256": "2910e0dbf307409801b36bda5ac353bfe3e48d7d0891bcdbe397ee27b6e0d455",
-      "size": 73307
+      "size": 73307,
+      "side": "client"
     },
     {
       "path": "mods/geckolib-fabric-1.21.1-4.9.3.jar",
@@ -383,7 +399,8 @@
       "path": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/bAo1Qhte/iris-fabric-1.8.14-beta.1%2Bmc1.21.1.jar",
       "sha256": "0ceb694040b4628bf3fa02286cfe5f0db833195669ab07f8caa4001359763eff",
-      "size": 2791343
+      "size": 2791343,
+      "side": "client"
     },
     {
       "path": "mods/jakeseconomy-1.3.0+1.21.1.jar",
@@ -407,25 +424,29 @@
       "path": "mods/journeymap-webmap-fabric-1.21.4-1.0.11.jar",
       "url": "https://raw.githubusercontent.com/jun5289/astral-pack/main/auto/mods/journeymap-webmap-fabric-1.21.4-1.0.11.jar",
       "sha256": "e800bbcde90d97a46ccc798e02d13f2e190346b0bf18c92e1f4d2d1bf973bfa0",
-      "size": 7131529
+      "size": 7131529,
+      "side": "client"
     },
     {
       "path": "mods/koreanpatch-fabric-1.9.6+mc1.21.jar",
       "url": "https://cdn.modrinth.com/data/qyulnpBL/versions/IMX0mIHl/koreanpatch-fabric-1.9.6%2Bmc1.21.jar",
       "sha256": "dd04e88e4dbf607ad297eb228f9570af96ff34c8e1f0a06137bfd35fb69f0f12",
-      "size": 649989
+      "size": 649989,
+      "side": "client"
     },
     {
       "path": "mods/lambdynamiclights-4.8.8+1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/IQcvNDtF/lambdynamiclights-4.8.8%2B1.21.1.jar",
       "sha256": "5c41d55ad9306f8d0a8c1b0174d71a3e333026b08adb6883653cd91ab6c5bea0",
-      "size": 2017417
+      "size": 2017417,
+      "side": "client"
     },
     {
       "path": "mods/language-reload-1.7.6+1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/uLbm7CG6/versions/lLMGPiZe/language-reload-1.7.6%2B1.21.1.jar",
       "sha256": "6431706e6243897c8b2aa8f4de7180037ee86110a865a5d48ee1a292d604a6af",
-      "size": 75091
+      "size": 75091,
+      "side": "client"
     },
     {
       "path": "mods/lionfishapi-3.1.jar",
@@ -449,7 +470,8 @@
       "path": "mods/main-menu-credits-1.2.0.jar",
       "url": "https://raw.githubusercontent.com/jun5289/astral-pack/main/auto/mods/main-menu-credits-1.2.0.jar",
       "sha256": "39aab1fdc172ab6ca7531137495d8a2e741c946acef9b1c919706e3929b9e1de",
-      "size": 14858
+      "size": 14858,
+      "side": "client"
     },
     {
       "path": "mods/mezz_config-1.21.1-fabric-0.7.1.jar",
@@ -473,7 +495,8 @@
       "path": "mods/modelfix-1.21-1.6-fabric.jar",
       "url": "https://cdn.modrinth.com/data/QdG47OkI/versions/FUZo6yCk/modelfix-1.21-1.6-fabric.jar",
       "sha256": "53a0701f3583e2b794825858d2e4b7613df8b2dd22c277544c4b55f4bd08537a",
-      "size": 62761
+      "size": 62761,
+      "side": "client"
     },
     {
       "path": "mods/modernfix-fabric-5.25.1+mc1.21.1.jar",
@@ -485,13 +508,15 @@
       "path": "mods/modmenu-11.0.4.jar",
       "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/v6Xx3fbU/modmenu-11.0.4.jar",
       "sha256": "a88e0d67c82b0434cbf56776c482587c275ed660f635d33f53ba485dfa30dcc3",
-      "size": 973059
+      "size": 973059,
+      "side": "client"
     },
     {
       "path": "mods/morechathistory-1.3.1.jar",
       "url": "https://cdn.modrinth.com/data/8qkXwOnk/versions/3siYJiWG/morechathistory-1.3.1.jar",
       "sha256": "f6032e46826b63e18c8848a3053e32652fc5298892a216a53dce66598925fc6c",
-      "size": 3573
+      "size": 3573,
+      "side": "client"
     },
     {
       "path": "mods/morerelics-1.7.7-forRelics-0.12.8-1.0-1.21.1.jar",
@@ -509,25 +534,29 @@
       "path": "mods/optigui-2.3.0-beta.9+1.21.jar",
       "url": "https://cdn.modrinth.com/data/JuksLGBQ/versions/npnKNaoI/optigui-2.3.0-beta.9%2B1.21.jar",
       "sha256": "5ba9a9349b038a3219e0b1fad48571e5f690633ed0e7c4c308b42317d7fef11f",
-      "size": 614152
+      "size": 614152,
+      "side": "client"
     },
     {
       "path": "mods/paginatedadvancements-2.5.1.jar",
       "url": "https://cdn.modrinth.com/data/pJogNFap/versions/fQnpir9a/paginatedadvancements-2.5.1.jar",
       "sha256": "776d8006401781bc036199acc9ba80f7dce6c3bcebbbfa260a774add750c4d2d",
-      "size": 71859
+      "size": 71859,
+      "side": "client"
     },
     {
       "path": "mods/polytone-fabric-1.21-3.7.1.jar",
       "url": "https://cdn.modrinth.com/data/3qAYkBMB/versions/c1LUG0zX/polytone-fabric-1.21-3.7.1.jar",
       "sha256": "7280960078e70a5b0c7ce2d56cea72889d30cda472b8b63dac614d75dfa77972",
-      "size": 1693108
+      "size": 1693108,
+      "side": "client"
     },
     {
       "path": "mods/puzzle-fabric-2.3.0+1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/3IuO68q1/versions/DuV4z8Sp/puzzle-fabric-2.3.0%2B1.21.1.jar",
       "sha256": "aa94f2c52d7bc45ed4e3260eaf054b5a014f0942be9c571686a04d823cf6cef6",
-      "size": 144462
+      "size": 144462,
+      "side": "client"
     },
     {
       "path": "mods/refinedstorage-fabric-2.0.9.jar",
@@ -563,7 +592,8 @@
       "path": "mods/rrls-5.0.10+mc1.21.1-fabric.jar",
       "url": "https://cdn.modrinth.com/data/ZP7xHXtw/versions/FDyKvCJ2/rrls-5.0.10%2Bmc1.21.1-fabric.jar",
       "sha256": "76d5356651c11107b9c223d01075b0b24bce4a2ff378f06ccd23a5e603d66929",
-      "size": 172463
+      "size": 172463,
+      "side": "client"
     },
     {
       "path": "mods/rsinfinitybooster-fabric-2.0.0+mc1.21.1.jar",
@@ -587,7 +617,8 @@
       "path": "mods/sodium-fabric-0.8.12+mc1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/AANobbMI/versions/KIRFiWG4/sodium-fabric-0.8.12%2Bmc1.21.1.jar",
       "sha256": "9ad11a616d1ca759867de8a5bbafcde5ab50b68dbd674110c7b90aeea251b793",
-      "size": 1573180
+      "size": 1573180,
+      "side": "client"
     },
     {
       "path": "mods/sophisticatedbackpacks-1.21.1-3.23.4.3.106.jar",
@@ -653,7 +684,8 @@
       "path": "mods/yosbr-0.1.2.jar",
       "url": "https://cdn.modrinth.com/data/WwbubTsV/versions/KMOzdYko/yosbr-0.1.2.jar",
       "sha256": "db4c744fd71f5617639cb0fdff72378b08d2852004f4045c62090de1bf53afcb",
-      "size": 17373
+      "size": 17373,
+      "side": "client"
     },
     {
       "path": "mods/youre-in-grave-danger-fabric-2.4.18.jar",
@@ -665,11 +697,13 @@
       "path": "mods/zoomify-2.15.2+1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/6jrMC48Z/zoomify-2.15.2%2B1.21.1.jar",
       "sha256": "6c317987df28922e227ab3ac4e39090460d99b965bcb9c8da8f9a4493b705d00",
-      "size": 872937
+      "size": 872937,
+      "side": "client"
     }
   ],
   "launcher": {
     "version": "1.0.0",
     "downloadUrl": "https://github.com/jun5289/astral-pack/raw/main/download/ASTRAL-Launcher.zip"
-  }
+  },
+  "sideInfo": true
 }
