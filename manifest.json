@@ -168,10 +168,10 @@
       "size": 19964709
     },
     {
-      "path": "mods/astral-ars-tooltip-compat-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/files/mods/astral-ars-tooltip-compat-1.0.0.jar",
-      "sha256": "c501d73466ffb0089e18ad317b319c2c00731bcc62fc68453d844f926820de4a",
-      "size": 2291,
+      "path": "mods/astral-ars-tooltip-compat-1.1.0.jar",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/files/mods/astral-ars-tooltip-compat-1.1.0.jar",
+      "sha256": "a0dfd413d050cee6a5b02e2bea9e662af655c9200a329608827254d5ebf83f8f",
+      "size": 5993,
       "side": "client"
     },
     {
