@@ -1,6 +1,6 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.17.13",
+  "packVersion": "0.17.14",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
   "javaArgs": "-Xmx6G -Xms2G",
@@ -45,6 +45,11 @@
       "path": "mods/legendary_monsters-2.2.4.jar",
       "url": "https://cursemaven.com/curse/maven/legendary-monsters-944035/9301784/legendary-monsters-944035-9301784.jar",
       "sha256": "5a659453d7f439f36a1cdf0cb74eb29cfa98d2b6c693424157e2b67ecb16e136"
+    },
+    {
+      "path": "mods/strawgolem-fabric-1.21-2.2.2.jar",
+      "url": "https://cdn.modrinth.com/data/Lv51AjnX/versions/JS637pFx/strawgolem-fabric-1.21-2.2.2.jar",
+      "sha256": "81b9961a3bfd5b4c7613e437eb9ce6fda1263e00dce0e1ffae1b43101b034bd7"
     }
   ],
   "launcher": {

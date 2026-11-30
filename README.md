@@ -2,6 +2,11 @@
 
 ASTRAL 실행기가 이 저장소의 `manifest.json`을 읽어 플레이어 PC를 자동 업데이트합니다.
 
+## 0.17.14 운영 서버 업데이트
+
+- [Straw Golem Updated 2.2.2](https://modrinth.com/mod/straw-golem-rebaled-updated/version/JS637pFx)는 서버와 실행기에 적용하며 기존 GeckoLib를 사용합니다.
+- [Dungeons and Taverns v4.4.4](https://modrinth.com/datapack/dungeons-and-taverns/version/9Dw6hgJA)는 서버의 월드 데이터팩으로 적용합니다. 구조물은 아직 생성되지 않은 청크에서 나타납니다.
+
 ## 0.17.13 운영 서버 업데이트
 
 - [Chunky 1.4.23 Fabric](https://modrinth.com/plugin/chunky/version/RVFHfo1D)은 서버의 mods 폴더에만 설치합니다. 설치 후 관리자가 범위를 지정해야 청크 생성을 시작합니다.

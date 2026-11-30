@@ -1,5 +1,7 @@
-0.17.13 업데이트
+0.17.14 업데이트
 
+- 짚 골렘 2.2.2 추가
+- 서버에서 새로 탐험하는 지역에 Dungeons and Taverns 구조물 추가
 - 서버 한글팩 보강: Bosses’Rise와 Qliphoth Awakening 주요 아이템 및 설명
 - 서버에 청크 사전 생성 도구 Chunky 추가
 - Legendary Monsters 2.2.4 추가

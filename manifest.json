@@ -1,9 +1,9 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.17.13",
+  "packVersion": "0.17.14",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
-  "notice": "0.17.13 업데이트\n\n- 서버 한글팩 보강: Bosses’Rise와 Qliphoth Awakening 주요 아이템 및 설명\n- 서버에 청크 사전 생성 도구 Chunky 추가\n- Legendary Monsters 2.2.4 추가\n- Ars Nouveau 5.14.0\n- Bosses’Rise 2.1.2\n- Qliphoth Awakening 3.2 및 FDLib 1.0.9\n- Kilt 21.1.19 호환 수정본, 기존 클라이언트 모드 6종 업데이트\n- 실행기에서 게임 설치 위치를 선택할 수 있습니다.\n\n게임 로딩 완료 후 멀티플레이에서 접속하세요. 운영 서버가 같은 버전으로 전환된 뒤 접속할 수 있습니다.",
+  "notice": "0.17.14 업데이트\n\n- 짚 골렘 2.2.2 추가\n- 서버에서 새로 탐험하는 지역에 Dungeons and Taverns 구조물 추가\n- 서버 한글팩 보강: Bosses’Rise와 Qliphoth Awakening 주요 아이템 및 설명\n- 서버에 청크 사전 생성 도구 Chunky 추가\n- Legendary Monsters 2.2.4 추가\n- Ars Nouveau 5.14.0\n- Bosses’Rise 2.1.2\n- Qliphoth Awakening 3.2 및 FDLib 1.0.9\n- Kilt 21.1.19 호환 수정본, 기존 클라이언트 모드 6종 업데이트\n- 실행기에서 게임 설치 위치를 선택할 수 있습니다.\n\n게임 로딩 완료 후 멀티플레이에서 접속하세요. 운영 서버가 같은 버전으로 전환된 뒤 접속할 수 있습니다.",
   "javaArgs": "-Xmx6G -Xms2G",
   "server": {
     "name": "SSTEAM 서버",
@@ -706,6 +706,12 @@
       "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/auto/mods/ssteam-more-relics-compat-1.0.0.jar",
       "sha256": "5b9dc3912ba417fc8a29ae4fa03c942c8281518206bcecb346c39add7393f1d0",
       "size": 3585
+    },
+    {
+      "path": "mods/strawgolem-fabric-1.21-2.2.2.jar",
+      "url": "https://cdn.modrinth.com/data/Lv51AjnX/versions/JS637pFx/strawgolem-fabric-1.21-2.2.2.jar",
+      "sha256": "81b9961a3bfd5b4c7613e437eb9ce6fda1263e00dce0e1ffae1b43101b034bd7",
+      "size": 2731634
     },
     {
       "path": "mods/trinkets-3.10.0.jar",
