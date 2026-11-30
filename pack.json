@@ -1,6 +1,6 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.17.14",
+  "packVersion": "0.17.15",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
   "javaArgs": "-Xmx6G -Xms2G",
@@ -15,7 +15,9 @@
   ],
   "clientOnlyFiles": [
     "mods/astral-ars-tooltip-compat-1.1.0.jar",
-    "mods/astral-chat-hud-compat-1.0.0.jar"
+    "mods/astral-chat-hud-compat-1.0.0.jar",
+    "mods/InventoryProfilesNext-fabric-1.21.1-2.2.3.jar",
+    "mods/libIPN-fabric-1.21.1-6.6.3.jar"
   ],
   "keepPlayerEdits": [
     "config/"
@@ -50,6 +52,16 @@
       "path": "mods/strawgolem-fabric-1.21-2.2.2.jar",
       "url": "https://cdn.modrinth.com/data/Lv51AjnX/versions/JS637pFx/strawgolem-fabric-1.21-2.2.2.jar",
       "sha256": "81b9961a3bfd5b4c7613e437eb9ce6fda1263e00dce0e1ffae1b43101b034bd7"
+    },
+    {
+      "path": "mods/InventoryProfilesNext-fabric-1.21.1-2.2.3.jar",
+      "url": "https://cdn.modrinth.com/data/O7RBXm3n/versions/A2gB9UGG/InventoryProfilesNext-fabric-1.21.1-2.2.3.jar",
+      "sha256": "66451b2ce914eaa4873132cd721530113b0994e57954fb2ecf0ffa531ab48476"
+    },
+    {
+      "path": "mods/libIPN-fabric-1.21.1-6.6.3.jar",
+      "url": "https://cdn.modrinth.com/data/onSQdWhM/versions/PSscYPRs/libIPN-fabric-1.21.1-6.6.3.jar",
+      "sha256": "e26e788c5c3542353c0c45fba231e9208a01b182d890815c22df40a1946b903e"
     }
   ],
   "launcher": {

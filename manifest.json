@@ -1,9 +1,9 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.17.14",
+  "packVersion": "0.17.15",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
-  "notice": "0.17.14 업데이트\n\n-농사 도와주는 짚 골렘 추가\n-한글팩 추가(리소스팩에서 적용바람)\n-던전 및 보스 추가 (기존 9종 ->30종)\n-청크 추가",
+  "notice": "0.17.15 업데이트\n\n-농사 도와주는 짚 골렘 추가\n-한글팩 추가(리소스팩에서 적용바람)\n-던전 및 보스 추가 (기존 9종 ->30종)\n-청크 추가\n-인벤토리·상자 정렬 및 같은 아이템 한꺼번에 넣기 추가",
   "javaArgs": "-Xmx6G -Xms2G",
   "server": {
     "name": "SSTEAM 서버",
@@ -92,6 +92,13 @@
       "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/aLnBqxFW/ImmediatelyFast-Fabric-1.6.15%2B1.21.1.jar",
       "sha256": "9c391f0864caf9083cac98e44b1ab6235e45fbf340efda5ba75e0a21929d05d5",
       "size": 342235,
+      "side": "client"
+    },
+    {
+      "path": "mods/InventoryProfilesNext-fabric-1.21.1-2.2.3.jar",
+      "url": "https://cdn.modrinth.com/data/O7RBXm3n/versions/A2gB9UGG/InventoryProfilesNext-fabric-1.21.1-2.2.3.jar",
+      "size": 1319405,
+      "sha256": "66451b2ce914eaa4873132cd721530113b0994e57954fb2ecf0ffa531ab48476",
       "side": "client"
     },
     {
@@ -498,6 +505,13 @@
       "url": "https://cursemaven.com/curse/maven/legendary-monsters-944035/9301784/legendary-monsters-944035-9301784.jar",
       "sha256": "5a659453d7f439f36a1cdf0cb74eb29cfa98d2b6c693424157e2b67ecb16e136",
       "size": 44757511
+    },
+    {
+      "path": "mods/libIPN-fabric-1.21.1-6.6.3.jar",
+      "url": "https://cdn.modrinth.com/data/onSQdWhM/versions/PSscYPRs/libIPN-fabric-1.21.1-6.6.3.jar",
+      "size": 636114,
+      "sha256": "e26e788c5c3542353c0c45fba231e9208a01b182d890815c22df40a1946b903e",
+      "side": "client"
     },
     {
       "path": "mods/lionfishapi-3.1.jar",
