@@ -1,5 +1,6 @@
-0.17.11 호환 배포
+0.17.12 업데이트
 
+- Legendary Monsters 2.2.4 추가
 - Ars Nouveau 5.14.0
 - Bosses’Rise 2.1.2
 - Qliphoth Awakening 3.2 및 FDLib 1.0.9

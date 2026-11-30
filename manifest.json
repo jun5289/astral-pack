@@ -1,9 +1,9 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.17.11",
+  "packVersion": "0.17.12",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
-  "notice": "0.17.11 호환 배포\n\n- Ars Nouveau 5.14.0\n- Bosses’Rise 2.1.2\n- Qliphoth Awakening 3.2 및 FDLib 1.0.9\n- Kilt 21.1.19 호환 수정본, 기존 클라이언트 모드 6종 업데이트\n- 실행기에서 게임 설치 위치를 선택할 수 있습니다.\n\n게임 로딩 완료 후 멀티플레이에서 접속하세요. 운영 서버가 같은 버전으로 전환된 뒤 접속할 수 있습니다.",
+  "notice": "0.17.12 업데이트\n\n- Legendary Monsters 2.2.4 추가\n- Ars Nouveau 5.14.0\n- Bosses’Rise 2.1.2\n- Qliphoth Awakening 3.2 및 FDLib 1.0.9\n- Kilt 21.1.19 호환 수정본, 기존 클라이언트 모드 6종 업데이트\n- 실행기에서 게임 설치 위치를 선택할 수 있습니다.\n\n게임 로딩 완료 후 멀티플레이에서 접속하세요. 운영 서버가 같은 버전으로 전환된 뒤 접속할 수 있습니다.",
   "javaArgs": "-Xmx6G -Xms2G",
   "server": {
     "name": "SSTEAM 서버",
@@ -492,6 +492,12 @@
       "sha256": "6431706e6243897c8b2aa8f4de7180037ee86110a865a5d48ee1a292d604a6af",
       "size": 75091,
       "side": "client"
+    },
+    {
+      "path": "mods/legendary_monsters-2.2.4.jar",
+      "url": "https://cursemaven.com/curse/maven/legendary-monsters-944035/9301784/legendary-monsters-944035-9301784.jar",
+      "sha256": "5a659453d7f439f36a1cdf0cb74eb29cfa98d2b6c693424157e2b67ecb16e136",
+      "size": 44757511
     },
     {
       "path": "mods/lionfishapi-3.1.jar",
