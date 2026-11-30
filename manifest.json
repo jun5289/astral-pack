@@ -168,6 +168,13 @@
       "size": 19964709
     },
     {
+      "path": "mods/astral-ars-tooltip-compat-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/files/mods/astral-ars-tooltip-compat-1.0.0.jar",
+      "sha256": "c501d73466ffb0089e18ad317b319c2c00731bcc62fc68453d844f926820de4a",
+      "size": 2291,
+      "side": "client"
+    },
+    {
       "path": "mods/balm-fabric-1.21.1-21.0.67.jar",
       "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/HY6fKMHC/balm-fabric-1.21.1-21.0.67.jar",
       "sha256": "8384e1df572784dc969802cc75dd28a1c8f194bb2cb17aef4271c564e59b6d61",

@@ -13,6 +13,9 @@
   "managedDirs": [
     "mods"
   ],
+  "clientOnlyFiles": [
+    "mods/astral-ars-tooltip-compat-1.0.0.jar"
+  ],
   "keepPlayerEdits": [
     "config/"
   ],

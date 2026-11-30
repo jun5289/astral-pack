@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"astral_ars_tooltip_compat","name":"ASTRAL Ars Tooltip Compatibility","version":"1.0.0","environment":"client","depends":{"minecraft":"1.21.1","fabricloader":">=0.20.1","kilt":"21.1.19"},"mixins":["astral-ars-tooltip.mixins.json"]}

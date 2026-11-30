@@ -25,6 +25,7 @@ func TestBuildManifest(t *testing.T) {
 	  "server":{"name":"ASTRAL","address":"play.example.com"},
 	  "baseUrl":"https://raw.githubusercontent.com/me/astral-pack/main/files",
 	  "managedDirs":["mods"],"keepPlayerEdits":["config/"],
+	  "clientOnlyFiles":["mods/astral class.jar"],
 	  "external":[{"path":"mods/boss mod.jar","url":"`+srv.URL+`/boss.jar"}]}`)
 	write(t, filepath.Join(root, "notice.txt"), "0.17.9 패치\r\n- 헤르메스 너프\r\n")
 	write(t, filepath.Join(root, "files/mods/astral class.jar"), "jar")
@@ -47,6 +48,9 @@ func TestBuildManifest(t *testing.T) {
 	jar := byPath["mods/astral class.jar"]
 	if jar.URL != "https://raw.githubusercontent.com/me/astral-pack/main/files/mods/astral%20class.jar" || jar.Size != 3 {
 		t.Fatalf("jar entry %+v", jar)
+	}
+	if jar.Side != "client" || len(rep.ClientOnly) != 1 {
+		t.Fatalf("local client-only jar entry %+v, report %+v", jar, rep.ClientOnly)
 	}
 	if byPath["config/astral.json"].AlwaysOverwrite() {
 		t.Fatal("config should keep player edits")

@@ -14,6 +14,7 @@ import (
 	"net/url"
 	"os"
 	"path/filepath"
+	"slices"
 	"sort"
 	"strings"
 
@@ -40,6 +41,7 @@ type PackConfig struct {
 	Server          *patch.ServerInfo   `json:"server,omitempty"`
 	BaseURL         string              `json:"baseUrl"`
 	ManagedDirs     []string            `json:"managedDirs"`
+	ClientOnlyFiles []string            `json:"clientOnlyFiles,omitempty"`
 	KeepPlayerEdits []string            `json:"keepPlayerEdits"`
 	External        []External          `json:"external"`
 	ImportMods      *ImportMods         `json:"importMods,omitempty"`
@@ -112,7 +114,12 @@ func Build(ctx context.Context, root string, client *http.Client, log func(strin
 		if size >= GitHubRawLimit {
 			rep.Warnings = append(rep.Warnings, fmt.Sprintf("%s 가 100MB 이상이라 GitHub에 올릴 수 없습니다", rel))
 		}
-		m.Files = append(m.Files, patch.FileEntry{Path: rel, URL: pc.BaseURL + escapePath(rel), SHA256: sum, Size: size})
+		entry := patch.FileEntry{Path: rel, URL: pc.BaseURL + escapePath(rel), SHA256: sum, Size: size}
+		if slices.Contains(pc.ClientOnlyFiles, rel) {
+			entry.Side = "client"
+			rep.ClientOnly = append(rep.ClientOnly, rel)
+		}
+		m.Files = append(m.Files, entry)
 		log("  [업로드] " + rel)
 		return nil
 	})
