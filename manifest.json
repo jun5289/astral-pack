@@ -175,6 +175,13 @@
       "side": "client"
     },
     {
+      "path": "mods/astral-chat-hud-compat-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/files/mods/astral-chat-hud-compat-1.0.0.jar",
+      "sha256": "802ea5ae733461784cd8c0d5823c6e7ae7a5f34fd371cdec4fbadeea06ab0e08",
+      "size": 2719,
+      "side": "client"
+    },
+    {
       "path": "mods/balm-fabric-1.21.1-21.0.67.jar",
       "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/HY6fKMHC/balm-fabric-1.21.1-21.0.67.jar",
       "sha256": "8384e1df572784dc969802cc75dd28a1c8f194bb2cb17aef4271c564e59b6d61",
