@@ -17,8 +17,8 @@
   ],
   "external": [],
   "launcher": {
-    "version": "1.0.0",
-    "downloadUrl": "https://github.com/jun5289/astral-pack/raw/main/download/ASTRAL-Launcher.zip"
+    "version": "1.1.0",
+    "downloadUrl": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/download/ASTRAL-Launcher-0.17.11.zip"
   },
   "importMods": {
     "from": "C:\\Users\\User\\curseforge\\minecraft\\Instances\\SSTEAM 1.9\\mods",
