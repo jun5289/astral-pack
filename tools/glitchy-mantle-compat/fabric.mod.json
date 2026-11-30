@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"astral_glitchy_mantle_compat","version":"1.0.0","name":"ASTRAL Glitchy Mantle Balance","environment":"*","depends":{"minecraft":"1.21.1","fabricloader":">=0.20.1","kilt":"21.1.19"},"mixins":["astral-glitchy-mantle.mixins.json"]}
