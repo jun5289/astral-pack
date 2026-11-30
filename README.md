@@ -2,6 +2,14 @@
 
 ASTRAL 실행기가 이 저장소의 `manifest.json`을 읽어 플레이어 PC를 자동 업데이트합니다.
 
+## 0.17.11 호환 배포
+
+- [Windows 실행기 1.1.0](https://github.com/jun5289/astral-pack/raw/refs/heads/compat-0.17.11/download/ASTRAL-Launcher-0.17.11.zip)
+- [서버용 ZIP](https://github.com/jun5289/astral-pack/raw/refs/heads/compat-0.17.11/download/ASTRAL-Server-0.17.11.zip)
+- [0.17.11 목록 생성기](https://github.com/jun5289/astral-pack/raw/refs/heads/compat-0.17.11/download/astral-packtool-0.17.11.exe)
+
+새 실행기는 `compat-0.17.11` 브랜치의 목록을 사용합니다. **[게임 설치 위치 변경]**에서 선택한 위치 아래에 전용 게임 폴더를 만듭니다. 공식 런처의 **ASTRAL CLASS** 설치에서 게임을 실행하고 로딩이 끝나면 멀티플레이에서 서버에 접속합니다. 운영 서버도 0.17.11 목록을 적용한 뒤 접속하세요. 목록을 다시 만들 때는 내려받은 0.17.11 목록 생성기를 저장소 루트에서 실행합니다. 아래 기존 다운로드 링크는 0.17.10 채널을 계속 사용합니다.
+
 - `pack.json` — 팩 설정 (버전, 서버 주소, Fabric 버전, CurseForge 인스턴스 경로)
 - `notice.txt` — 실행기에 표시되는 공지/패치 노트
 - `files/` — 직접 올리는 파일 (ASTRAL CLASS jar, 기본 config)

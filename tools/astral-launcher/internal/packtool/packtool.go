@@ -36,6 +36,7 @@ type PackConfig struct {
 	FabricLoader    string              `json:"fabricLoader"`
 	Notice          string              `json:"notice"`
 	JavaArgs        string              `json:"javaArgs,omitempty"`
+	JavaModules     []string            `json:"javaModules,omitempty"`
 	Server          *patch.ServerInfo   `json:"server,omitempty"`
 	BaseURL         string              `json:"baseUrl"`
 	ManagedDirs     []string            `json:"managedDirs"`
@@ -86,7 +87,7 @@ func Build(ctx context.Context, root string, client *http.Client, log func(strin
 
 	m := &patch.Manifest{
 		PackName: pc.PackName, PackVersion: pc.PackVersion, Minecraft: pc.Minecraft,
-		FabricLoader: pc.FabricLoader, Notice: pc.Notice, JavaArgs: pc.JavaArgs,
+		FabricLoader: pc.FabricLoader, Notice: pc.Notice, JavaArgs: pc.JavaArgs, JavaModules: pc.JavaModules,
 		Server: pc.Server, ManagedDirs: pc.ManagedDirs, Launcher: pc.Launcher,
 	}
 	rep := &Report{}

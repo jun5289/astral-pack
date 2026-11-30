@@ -25,12 +25,13 @@ type Config struct {
 	Icon        string `json:"icon"`
 	// Optional overrides.
 	MinecraftDir string `json:"minecraftDir,omitempty"`
+	GameDir      string `json:"gameDir,omitempty"`
 	LauncherPath string `json:"launcherPath,omitempty"`
 	FabricMeta   string `json:"fabricMeta,omitempty"`
 }
 
 // LauncherVersion is this build's version, compared with manifest.launcher.
-var LauncherVersion = "1.0.0"
+var LauncherVersion = "1.1.0"
 
 const placeholderMarker = "YOUR_GITHUB_ID"
 
@@ -81,7 +82,38 @@ func (c *Config) Paths() (mcDir, gameDir string, err error) {
 	if mcDir == "" {
 		mcDir = filepath.Join(base, ".minecraft")
 	}
+	if c.GameDir != "" {
+		if !filepath.IsAbs(c.GameDir) {
+			return "", "", errors.New("gameDir에는 전체 경로를 입력해야 합니다")
+		}
+		return mcDir, c.GameDir, nil
+	}
 	return mcDir, filepath.Join(base, c.GameFolder), nil
+}
+
+// SaveGameDir updates the local override while retaining the other settings.
+func SaveGameDir(exeDir, gameDir string) error {
+	if !filepath.IsAbs(gameDir) {
+		return errors.New("게임 폴더에는 전체 경로를 입력해야 합니다")
+	}
+	path := filepath.Join(exeDir, "launcher.json")
+	settings := map[string]json.RawMessage{}
+	if raw, err := os.ReadFile(path); err == nil {
+		if err := json.Unmarshal(raw, &settings); err != nil {
+			return err
+		}
+		if settings == nil {
+			return errors.New("launcher.json 설정이 비어 있습니다")
+		}
+	} else if !os.IsNotExist(err) {
+		return err
+	}
+	settings["gameDir"], _ = json.Marshal(gameDir)
+	data, err := json.MarshalIndent(settings, "", "  ")
+	if err != nil {
+		return err
+	}
+	return writeFileAtomic(path, data)
 }
 
 // FetchManifest downloads and validates the manifest. A cache-busting query

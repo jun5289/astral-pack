@@ -11,6 +11,7 @@ import (
 	"os"
 	"os/exec"
 	"path/filepath"
+	"runtime"
 	"strings"
 	"sync"
 	"syscall"
@@ -59,6 +60,7 @@ func runUI(cfg *patch.Config, cfgErr error) error {
 	must(w.Bind("startUpdate", a.startUpdate))
 	must(w.Bind("launchGame", a.launchGame))
 	must(w.Bind("openGameFolder", a.openGameFolder))
+	must(w.Bind("chooseGameFolder", a.chooseGameFolder))
 	must(w.Bind("openLogFolder", func() error { return openFolder(logDir()) }))
 	must(w.Bind("openLink", func(u string) error {
 		if !strings.HasPrefix(u, "https://") {
@@ -89,6 +91,8 @@ func (a *app) getInfo() map[string]any {
 	info := map[string]any{"launcherVersion": patch.LauncherVersion, "title": "ASTRAL CLASS"}
 	if a.cfg != nil {
 		info["title"] = a.cfg.Title
+		_, gameDir, _ := a.cfg.Paths()
+		info["gameDir"] = gameDir
 	}
 	if a.cfgErr != nil {
 		info["configError"] = a.cfgErr.Error()
@@ -138,6 +142,9 @@ func (a *app) startUpdate() error {
 		done := map[string]any{"type": "done", "message": summary, "packVersion": out.Manifest.PackVersion}
 		if s := out.Manifest.Server; s != nil && s.Address != "" {
 			done["server"] = s.Name
+			if s.ManualConnect {
+				done["manualConnectAddress"] = s.Address
+			}
 			if s.Name == "" {
 				done["server"] = s.Address
 			}
@@ -158,6 +165,9 @@ func (a *app) launchGame() (string, error) {
 	a.mu.Unlock()
 	if !ready {
 		return "", errors.New("업데이트가 끝난 뒤 시작할 수 있습니다")
+	}
+	if processRunning("MinecraftLauncher.exe") || processRunning("Minecraft.exe") {
+		return "running", nil
 	}
 	paths := patch.LauncherCandidates(os.Getenv)
 	if a.cfg.LauncherPath != "" {
@@ -197,6 +207,70 @@ func (a *app) openGameFolder() error {
 		return err
 	}
 	return openFolder(dir)
+}
+
+func (a *app) chooseGameFolder() (string, error) {
+	if a.cfgErr != nil {
+		return "", a.cfgErr
+	}
+	a.mu.Lock()
+	defer a.mu.Unlock()
+	if a.running {
+		return "", errors.New("업데이트가 끝난 뒤 설치 위치를 변경할 수 있습니다")
+	}
+	parent, err := browseFolder(a.w.Window())
+	if err != nil || parent == "" {
+		return "", err
+	}
+	dir := filepath.Join(parent, a.cfg.GameFolder)
+	exe, err := os.Executable()
+	if err != nil {
+		return "", err
+	}
+	if err := os.MkdirAll(dir, 0o755); err != nil {
+		return "", fmt.Errorf("게임 폴더를 만들 수 없습니다: %w", err)
+	}
+	if err := patch.SaveGameDir(filepath.Dir(exe), dir); err != nil {
+		return "", fmt.Errorf("설치 위치를 저장할 수 없습니다: %w", err)
+	}
+	a.cfg.GameDir, a.gameDir, a.ready = dir, dir, false
+	return dir, nil
+}
+
+func browseFolder(owner unsafe.Pointer) (string, error) {
+	runtime.LockOSThread()
+	defer runtime.UnlockOSThread()
+	ole := syscall.NewLazyDLL("ole32.dll")
+	flags := uint32(1) // BIF_RETURNONLYFSDIRS
+	if result, _, _ := ole.NewProc("OleInitialize").Call(0); result == 0 || result == 1 {
+		defer ole.NewProc("OleUninitialize").Call()
+		flags |= 0x40 // BIF_NEWDIALOGSTYLE
+	}
+
+	type browseInfo struct {
+		owner, root uintptr
+		displayName *uint16
+		title       *uint16
+		flags       uint32
+		callback    uintptr
+		param       uintptr
+		image       int32
+	}
+	title, _ := syscall.UTF16PtrFromString("ASTRAL 게임 폴더를 만들 위치를 선택하세요")
+	var displayName [syscall.MAX_PATH]uint16
+	info := browseInfo{owner: uintptr(owner), displayName: &displayName[0], title: title, flags: flags}
+	shell := syscall.NewLazyDLL("shell32.dll")
+	item, _, _ := shell.NewProc("SHBrowseForFolderW").Call(uintptr(unsafe.Pointer(&info)))
+	if item == 0 {
+		return "", nil
+	}
+	defer ole.NewProc("CoTaskMemFree").Call(item)
+	var path [syscall.MAX_PATH]uint16
+	ok, _, _ := shell.NewProc("SHGetPathFromIDListW").Call(item, uintptr(unsafe.Pointer(&path[0])))
+	if ok == 0 {
+		return "", errors.New("선택한 항목의 폴더 경로를 확인할 수 없습니다")
+	}
+	return syscall.UTF16ToString(path[:]), nil
 }
 
 func openFolder(dir string) error { return exec.Command("explorer.exe", dir).Start() }

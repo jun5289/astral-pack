@@ -184,3 +184,32 @@ go run ./cmd/verifypack <astral-pack 경로> https://raw.githubusercontent.com/j
 - 이 저장소 로컬 클론: `C:\Users\User\Desktop\Sunlitsky\astral-pack`
 - CurseForge 인스턴스: `C:\Users\User\curseforge\minecraft\Instances\SSTEAM 1.9`
 - 플레이어 게임 폴더: `%APPDATA%\.astralclass` (로그: `logs\latest.log`)
+
+## 9. 신규 모드 도입 검토 (2026-11-30)
+
+Minecraft 1.21.1 / Fabric Loader 0.20.1 / Kilt 21.1.19에서 세 후보의 배포 등록을 보류했다. 공개 배포 JAR의 `META-INF/neoforge.mods.toml`과 언어 파일을 확인했다. 아래 필수 의존성은 모두 클라이언트와 서버에 적용된다.
+
+| 후보 (1.21.1 NeoForge) | JAR에 선언된 필수 의존성 | 현재 팩에서 확인할 사항 |
+|---|---|---|
+| [Ars Nouveau 5.14.0](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau/files/9924713) | NeoForge 21.0.86-beta 이상, Curios `[1.19-5.0.7.1,)`, GeckoLib 4.2.1 이상 | 팩에는 NeoForge Curios 9.5.1과 Fabric GeckoLib 4.9.3이 있다. Kilt의 GeckoLib 연동을 포함해 주문·Curios 슬롯·필경대가 이 버전 조합에서 동작하는지 확인해야 한다. Patchouli는 이 JAR의 필수 의존성 목록에 없다. |
+| [Bosses'Rise 2.1.2](https://www.curseforge.com/minecraft/mc-mods/bossesrise/files/8123167) | Minecraft 1.21.1, NeoForge 21.1.209 이상, GeckoLib 4.8.2 이상 5 미만 | Fabric GeckoLib 4.9.3은 숫자 범위에 든다. Kilt 이슈에 1.21.1 아이템 텍스처 누락이 보고돼 있어 열쇠와 보스 렌더링을 확인해야 한다. [Kilt 이슈 #900](https://github.com/KiltMC/Kilt/issues/900) |
+| [Qliphoth Awakening 3.2](https://www.curseforge.com/minecraft/mc-mods/qliphoth-awakening/files/8373639) | Minecraft 1.21.1 이상 1.22 미만, NeoForge 21.1 이상, FDLib 1.0.8 이상 2.0.0 미만 | 현재 팩에 FDLib가 없다. [FDLib 1.0.9](https://www.curseforge.com/minecraft/mc-mods/fdlib/files/7844741)는 범위에 드는 1.21.1 NeoForge 빌드이며 NeoForge 21.1.0 이상을 요구한다. Kilt에서 FDLib와 후보 모드를 함께 구동할 근거가 아직 없다. |
+
+저장소의 Kilt JAR은 NeoForge API 버전을 `21.1.265`로 표시한다. 세 후보 및 FDLib의 NeoForge 최소 버전은 이 값의 범위에 든다. Kilt는 Fabric GeckoLib를 우선하는 클라이언트 연동을 포함한다. 버전 범위와 연동 코드만으로는 전체 팩의 시작, 렌더링, 네트워크 및 저장 동작을 확인할 수 없다. [Kilt 21.1.19 릴리스](https://github.com/KiltMC/Kilt/releases/tag/v21.1.19) · [API 버전 상수](https://github.com/KiltMC/Kilt/blob/v21.1.19/src/main/kotlin/xyz/bluspring/kilt/loader/Constants.kt) · [GeckoLib 연동 코드](https://github.com/KiltMC/Kilt/blob/v21.1.19/compat/fabric-compats/src/main/kotlin/xyz/bluspring/kilt/compat/fabric/KiltFabricCompatsKnitExtension.kt)
+
+Ars Nouveau에는 `assets/ars_nouveau/lang/ko_kr.json`이 포함돼 있다. Bosses'Rise와 Qliphoth Awakening에는 해당 빌드의 한국어 파일이 없으며, 추후 번역을 추가할 경로는 각각 `assets/block_factorys_bosses/lang/ko_kr.json`, `assets/fdbosses/lang/ko_kr.json`이다. 출시 후보의 원본 언어 키와 형식 지정자를 기준으로 작업한다.
+
+운영 환경에서는 현재 팩으로 계속 플레이한다. 보스 콘텐츠는 이미 매니페스트에 있는 [Bosses of Mass Destruction 1.10.2](https://modrinth.com/mod/bosses-of-mass-destruction/changelog?page=1)를 이용할 수 있다. 세 후보 자체를 먼저 체험하려면 새 월드를 사용하는 별도 NeoForge 1.21.1 클라이언트와 서버에서 각 모드의 공식 JAR 및 필수 의존성 조합을 확인한다.
+
+### 같은 Fabric/Kilt 구성으로 수동 테스트
+
+1. 별도 Fabric 1.21.1 / Loader 0.20.1 클라이언트와 전용 서버에 현재 매니페스트의 클라이언트·서버별 모드 구성을 준비한다. 서버는 로컬 테스트 주소와 새 월드를 사용한다. 먼저 후보 없이 양쪽을 시작하고 접속한 뒤 종료한다.
+2. 위 표의 후보를 한 번에 하나씩 양쪽에 같은 JAR로 넣는다. Qliphoth Awakening은 FDLib도 함께 넣는다. GeckoLib가 필요한 두 후보는 기존 Fabric GeckoLib로 먼저 확인하고, 같은 ID의 NeoForge GeckoLib를 동시에 넣지 않는다. 운영 매니페스트를 읽는 자동 업데이터의 관리 폴더에서는 테스트 JAR가 백업으로 이동할 수 있으므로 별도 테스트 인스턴스에서 직접 시작한다.
+3. 양쪽 로그에서 의존성, Mixin, 레지스트리, 접속 오류를 확인한다. Ars Nouveau는 주문서·주문 시전·Curios 슬롯·필경대 및 한국어 표시를 확인한다. Bosses'Rise는 열쇠의 인벤토리·손 렌더링, 던전과 보스 단계 및 보상을 확인한다. Qliphoth Awakening은 코덱스·보스 소환·단계 전환·보상을 확인한다.
+4. 서버 재시작 후 재접속해 아이템·진행 상태가 보존되는지 확인한다. 성공한 정확한 JAR 조합과 로그를 기록하고, 개별 테스트를 통과한 조합도 함께 설치한 상태로 한 번 더 검증한다.
+
+## 10. 0.17.11 호환 배포
+
+이 항목은 위 도입 검토 이후 결과를 기록한다. 수정된 Kilt, Java 21의 `jdk.incubator.vector` 모듈 및 수동 접속을 적용한 격리 구성에서 세 후보를 동시에 구동했다. 운영자가 별도로 실제 접속 성공을 확인했다. 변경된 두 Kilt 클래스의 소스 패치와 재현 도구는 [tools/kilt-compat](tools/kilt-compat/)에 있다.
+
+`compat-0.17.11` 브랜치의 실행기와 서버 ZIP은 이 브랜치의 매니페스트를 고정으로 사용한다. `main`의 기존 실행기와 매니페스트는 0.17.10 채널에 남아 있다. 운영 서버 전환 전에는 새 실행기를 기존 운영 서버에 접속시키지 않는다. 기존 CurseForge 인스턴스에서 이 브랜치의 매니페스트를 재생성할 때는 먼저 0.17.11 목록에 맞춰 클라이언트 전용 모드 여섯 개를 갱신한다.

@@ -11,6 +11,7 @@ import (
 	"os"
 	"path/filepath"
 	"strconv"
+	"strings"
 )
 
 // DefaultFabricMeta is the official Fabric metadata service.
@@ -69,7 +70,7 @@ func InstallVersion(ctx context.Context, client *http.Client, metaBase, mcDir, p
 		args = map[string]any{}
 	}
 	game, _ := args["game"].([]any)
-	if m.Server != nil && m.Server.Address != "" {
+	if m.Server != nil && m.Server.Address != "" && !m.Server.ManualConnect {
 		host, port, err := SplitServerAddress(m.Server.Address)
 		if err != nil {
 			return "", err
@@ -80,6 +81,10 @@ func InstallVersion(ctx context.Context, client *http.Client, metaBase, mcDir, p
 		game = []any{}
 	}
 	args["game"] = game
+	if len(m.JavaModules) > 0 {
+		jvm, _ := args["jvm"].([]any)
+		args["jvm"] = append(jvm, "--add-modules="+strings.Join(m.JavaModules, ","))
+	}
 	profile["arguments"] = args
 
 	out, err := json.MarshalIndent(profile, "", "  ")

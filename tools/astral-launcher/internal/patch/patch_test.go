@@ -202,10 +202,40 @@ func TestInstallVersionAddsQuickPlay(t *testing.T) {
 	if !strings.Contains(read(t, filepath.Join(mc, "versions", id, id+".json")), "new.example.com:25570") {
 		t.Fatal("server change not applied")
 	}
+	f.manifest.Server.ManualConnect = true
+	f.manifest.JavaModules = []string{"jdk.incubator.vector"}
+	if _, err := InstallVersion(context.Background(), f.srv.Client(), f.srv.URL, mc, "astral-class", f.manifest); err != nil {
+		t.Fatal(err)
+	}
+	versionJSON := read(t, filepath.Join(mc, "versions", id, id+".json"))
+	if strings.Contains(versionJSON, "quickPlay") || !strings.Contains(versionJSON, "--add-modules=jdk.incubator.vector") {
+		t.Fatalf("manual connection or Java module argument missing: %s", versionJSON)
+	}
 	f.manifest.Server = nil
 	InstallVersion(context.Background(), f.srv.Client(), f.srv.URL, mc, "astral-class", f.manifest)
 	if strings.Contains(read(t, filepath.Join(mc, "versions", id, id+".json")), "quickPlay") {
 		t.Fatal("quick play should be removed when no server is set")
+	}
+}
+
+func TestSaveGameDirPreservesLauncherSettings(t *testing.T) {
+	dir := t.TempDir()
+	configPath := filepath.Join(dir, "launcher.json")
+	mustWrite(t, configPath, `{"manifestUrl":"https://example.com/manifest.json","profileKey":"astral-test"}`)
+	gameDir := filepath.Join(t.TempDir(), "ASTRAL")
+	if err := SaveGameDir(dir, gameDir); err != nil {
+		t.Fatal(err)
+	}
+	cfg, err := LoadConfig([]byte(`{"gameFolder":".astralclass"}`), dir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	_, actual, err := cfg.Paths()
+	if err != nil || actual != gameDir || cfg.ProfileKey != "astral-test" || cfg.ManifestURL != "https://example.com/manifest.json" {
+		t.Fatalf("game folder or existing settings changed: %+v, %q, %v", cfg, actual, err)
+	}
+	if err := SaveGameDir(dir, "relative"); err == nil {
+		t.Fatal("relative folder should be rejected")
 	}
 }
 
@@ -253,6 +283,9 @@ func TestLauncherProfilePreservesOtherProfiles(t *testing.T) {
 }
 
 func TestUpdateEndToEnd(t *testing.T) {
+	previousVersion := LauncherVersion
+	LauncherVersion = "1.0.0"
+	t.Cleanup(func() { LauncherVersion = previousVersion })
 	f := newFixture(t)
 	home := t.TempDir()
 	t.Setenv("HOME", home)

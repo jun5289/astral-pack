@@ -64,6 +64,7 @@
     </div>
     <div class="card" id="updateBanner"></div>
     <button class="linkbtn" onclick="openGameFolder().catch(showError)">게임 폴더 열기</button>
+    <button class="linkbtn" id="chooseFolder" onclick="changeGameFolder()">게임 설치 위치 변경</button>
     <button class="linkbtn" onclick="openLogFolder().catch(showError)">오류 기록(로그) 폴더 열기</button>
   </aside>
 </main>
@@ -81,6 +82,7 @@
   function fmtMB(n) { return (n / 1048576).toFixed(1) + "MB"; }
   function showError(e) { setStatus(String(e && e.message || e), "error"); $("retry").style.display = "block"; }
 
+  let manualConnectAddress = "";
   window.onLauncherEvent = function (e) {
     const fill = $("fill");
     switch (e.type) {
@@ -102,6 +104,7 @@
         setStatus(e.message, "ok");
         $("packVersion").textContent = "v" + e.packVersion;
         $("server").textContent = e.server || "-";
+        manualConnectAddress = e.manualConnectAddress || "";
         $("start").disabled = false;
         $("retry").style.display = "block";
         if (e.launcherUpdate) {
@@ -131,17 +134,39 @@
     startUpdate().catch(showError);
   }
 
+  async function changeGameFolder() {
+    const button = $("chooseFolder");
+    button.disabled = true;
+    try {
+      const gameDir = await chooseGameFolder();
+      if (gameDir) {
+        button.title = gameDir;
+        beginUpdate();
+      }
+    } catch (e) {
+      showError(e);
+    } finally {
+      button.disabled = false;
+    }
+  }
+
   async function start() {
     $("start").disabled = true;
     try {
-      await launchGame();
-      setStatus("공식 런처가 열립니다. 'ASTRAL CLASS' 가 선택된 상태에서 [플레이]를 누르면 서버로 바로 접속됩니다.", "ok");
+      const result = await launchGame();
+      const launcherStatus = result === "running"
+        ? "공식 런처가 이미 열려 있습니다. 게임을 시작했다면 로딩이 끝날 때까지 기다려 주세요."
+        : "공식 런처가 열립니다. 'ASTRAL CLASS' 설치에서 [플레이]를 누르세요.";
+      setStatus(manualConnectAddress
+        ? `${launcherStatus} 게임 로딩 후 멀티플레이에서 ${manualConnectAddress}로 접속하세요.`
+        : launcherStatus, "ok");
     } catch (e) { showError(e); }
     setTimeout(() => { $("start").disabled = false; }, 4000);
   }
 
   window.addEventListener("DOMContentLoaded", async () => {
     const info = await getInfo();
+    $("chooseFolder").title = info.gameDir || "";
     $("title").textContent = info.title;
     $("launcherVersion").textContent = info.launcherVersion;
     document.title = info.title + " Launcher";

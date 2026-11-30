@@ -1,34 +1,64 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.17.10",
+  "packVersion": "0.17.11",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
   "javaArgs": "-Xmx6G -Xms2G",
   "server": {
     "name": "SSTEAM 서버",
-    "address": "steambang11.duckdns.org"
+    "address": "steambang11.duckdns.org",
+    "manualConnect": true
   },
-  "baseUrl": "https://raw.githubusercontent.com/jun5289/astral-pack/main/files/",
+  "baseUrl": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/files/",
   "managedDirs": [
     "mods"
   ],
   "keepPlayerEdits": [
     "config/"
   ],
-  "external": [],
+  "external": [
+    {
+      "path": "mods/ars_nouveau-1.21.1-5.14.0.jar",
+      "url": "https://cursemaven.com/curse/maven/ars-nouveau-401955/9924713/ars-nouveau-401955-9924713.jar",
+      "sha256": "24cb2ec429f830428fb7d133c6240605431d3ea6dfa0a0e5dc513a0f52b22092"
+    },
+    {
+      "path": "mods/block_factorys_bosses-2.1.2-neo-1.21.1.jar",
+      "url": "https://cursemaven.com/curse/maven/bossesrise-1314084/8123167/bossesrise-1314084-8123167.jar",
+      "sha256": "9e230bd509e7aeb3af4c08125db0340734c0179d83483649a16e45c0ea085e8c"
+    },
+    {
+      "path": "mods/fdbosses-3.2-1.21.1.jar",
+      "url": "https://cursemaven.com/curse/maven/qliphoth-awakening-1271707/8373639/qliphoth-awakening-1271707-8373639.jar",
+      "sha256": "b388d0e1c4987dff41eadac5e236ebc16d41b18bb06b9bbcbf7c40a53fdef78c"
+    },
+    {
+      "path": "mods/fdlib-1.0.9-1.21.1.jar",
+      "url": "https://cursemaven.com/curse/maven/fdlib-1271749/7844741/fdlib-1271749-7844741.jar",
+      "sha256": "84c2ba547695abbe488533681714ee53bc4412c6983f305d2d9deaa3ada0a710"
+    }
+  ],
   "launcher": {
-    "version": "1.0.0",
-    "downloadUrl": "https://github.com/jun5289/astral-pack/raw/main/download/ASTRAL-Launcher.zip"
+    "version": "1.1.0",
+    "downloadUrl": "https://github.com/jun5289/astral-pack/raw/refs/heads/compat-0.17.11/download/ASTRAL-Launcher-0.17.11.zip"
   },
   "importMods": {
     "from": "C:\\Users\\User\\curseforge\\minecraft\\Instances\\SSTEAM 1.9\\mods",
     "exclude": [
       "astral-class-",
-      "ai-jobs-"
+      "ai-jobs-",
+      "Kilt-",
+      "ars_nouveau-",
+      "block_factorys_bosses-",
+      "fdbosses-",
+      "fdlib-"
     ],
     "clientOnly": [
       "main-menu-credits-",
       "journeymap-webmap-"
     ]
-  }
+  },
+  "javaModules": [
+    "jdk.incubator.vector"
+  ]
 }

@@ -1,0 +1,45 @@
+diff --git a/src/main/java/xyz/bluspring/kilt/injects/world/level/levelgen/feature/MonsterRoomFeatureInject.java b/src/main/java/xyz/bluspring/kilt/injects/world/level/levelgen/feature/MonsterRoomFeatureInject.java
+index 7704c7c..0318257 100644
+--- a/src/main/java/xyz/bluspring/kilt/injects/world/level/levelgen/feature/MonsterRoomFeatureInject.java
++++ b/src/main/java/xyz/bluspring/kilt/injects/world/level/levelgen/feature/MonsterRoomFeatureInject.java
+@@ -9,10 +9,16 @@ import net.neoforged.neoforge.common.MonsterRoomHooks;
+ import org.spongepowered.asm.mixin.Mixin;
+ import org.spongepowered.asm.mixin.injection.At;
+
++import java.util.NoSuchElementException;
++
+ @Mixin(MonsterRoomFeature.class)
+ public abstract class MonsterRoomFeatureInject {
+     @ModifyReturnValue(method = "randomEntityId", at = @At("RETURN"))
+     private EntityType<?> kilt$tryReturnRandomDungeonMob(EntityType<?> original, @Local(argsOnly = true) RandomSource randomSource) {
+-        return MonsterRoomHooks.getRandomMonsterRoomMob(randomSource);
++        try {
++            return MonsterRoomHooks.getRandomMonsterRoomMob(randomSource);
++        } catch (NoSuchElementException ignored) {
++            return original;
++        }
+     }
+ }
+diff --git a/src/main/java/xyz/bluspring/kilt/mixin/compat/fabric_api/network/ServerConfigurationNetworkAddonMixin.java b/src/main/java/xyz/bluspring/kilt/mixin/compat/fabric_api/network/ServerConfigurationNetworkAddonMixin.java
+index 4487038..e44e3dc 100644
+--- a/src/main/java/xyz/bluspring/kilt/mixin/compat/fabric_api/network/ServerConfigurationNetworkAddonMixin.java
++++ b/src/main/java/xyz/bluspring/kilt/mixin/compat/fabric_api/network/ServerConfigurationNetworkAddonMixin.java
+@@ -31,8 +31,16 @@ public abstract class ServerConfigurationNetworkAddonMixin extends AbstractChann
+
+     @Inject(method = "startConfiguration", at = @At(value = "INVOKE", target = "Lnet/fabricmc/fabric/impl/networking/server/ServerConfigurationNetworkAddon;sendInitialChannelRegistrationPacket()V", shift = At.Shift.AFTER))
+     private void kilt$setupNeoConnection(CallbackInfoReturnable<Boolean> cir) {
+-        this.sendPacket(this.createRegistrationPayload(RegistrationPayload.UNREGISTER, NetworkRegistry.getInitialServerUnregisterChannels()));
+-        this.sendPacket(this.createRegistrationPayload(RegistrationPayload.REGISTER, NetworkRegistry.getInitialListeningChannels(this.handler.flow())));
++        var unregister = this.createRegistrationPayload(RegistrationPayload.UNREGISTER, NetworkRegistry.getInitialServerUnregisterChannels());
++        if (unregister != null) {
++            this.sendPacket(unregister);
++        }
++
++        var register = this.createRegistrationPayload(RegistrationPayload.REGISTER, NetworkRegistry.getInitialListeningChannels(this.handler.flow()));
++        if (register != null) {
++            this.sendPacket(register);
++        }
++
+         this.sendPacket(new ModdedNetworkQueryPayload(Map.of()));
+     }
+ }

@@ -35,10 +35,11 @@ func (f FileEntry) ForSide(side string) bool { return f.Side == "" || side == ""
 // AlwaysOverwrite reports whether a differing local copy is replaced.
 func (f FileEntry) AlwaysOverwrite() bool { return f.Overwrite == nil || *f.Overwrite }
 
-// ServerInfo is the server the game joins automatically on start.
+// ServerInfo identifies the server in the launcher.
 type ServerInfo struct {
-	Name    string `json:"name"`
-	Address string `json:"address"` // host or host:port
+	Name          string `json:"name"`
+	Address       string `json:"address"` // host or host:port
+	ManualConnect bool   `json:"manualConnect,omitempty"`
 }
 
 // LauncherInfo advertises the newest launcher build so old copies can tell
@@ -56,6 +57,7 @@ type Manifest struct {
 	FabricLoader string        `json:"fabricLoader"`
 	Notice       string        `json:"notice"`
 	JavaArgs     string        `json:"javaArgs,omitempty"`
+	JavaModules  []string      `json:"javaModules,omitempty"`
 	Server       *ServerInfo   `json:"server,omitempty"`
 	ManagedDirs  []string      `json:"managedDirs"`
 	Files        []FileEntry   `json:"files"`
@@ -69,6 +71,7 @@ var (
 	versionRe = regexp.MustCompile(`^[0-9A-Za-z][0-9A-Za-z.+_-]{0,63}$`)
 	sha256Re  = regexp.MustCompile(`^[0-9a-f]{64}$`)
 	hostRe    = regexp.MustCompile(`^[0-9A-Za-z.-]{1,253}$`)
+	moduleRe  = regexp.MustCompile(`^[A-Za-z][A-Za-z0-9_]*(\.[A-Za-z][A-Za-z0-9_]*)*$`)
 )
 
 // Folders inside the game directory the launcher must never manage, because
@@ -107,6 +110,11 @@ func (m *Manifest) Validate() error {
 	}
 	if strings.ContainsAny(m.JavaArgs, "\r\n") {
 		return errors.New("manifest: javaArgs에 줄바꿈을 넣을 수 없습니다")
+	}
+	for _, module := range m.JavaModules {
+		if !moduleRe.MatchString(module) {
+			return fmt.Errorf("manifest: Java 모듈 이름이 올바르지 않습니다: %q", module)
+		}
 	}
 	for _, d := range m.ManagedDirs {
 		clean, err := CleanRelPath(d)
