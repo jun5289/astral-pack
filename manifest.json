@@ -3,7 +3,7 @@
   "packVersion": "0.17.14",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
-  "notice": "0.17.14 업데이트\n\n- 짚 골렘 2.2.2 추가\n- 서버에서 새로 탐험하는 지역에 Dungeons and Taverns 구조물 추가\n- 서버 한글팩 보강: Bosses’Rise와 Qliphoth Awakening 주요 아이템 및 설명\n- 서버에 청크 사전 생성 도구 Chunky 추가\n- Legendary Monsters 2.2.4 추가\n- Ars Nouveau 5.14.0\n- Bosses’Rise 2.1.2\n- Qliphoth Awakening 3.2 및 FDLib 1.0.9\n- Kilt 21.1.19 호환 수정본, 기존 클라이언트 모드 6종 업데이트\n- 실행기에서 게임 설치 위치를 선택할 수 있습니다.\n\n게임 로딩 완료 후 멀티플레이에서 접속하세요. 운영 서버가 같은 버전으로 전환된 뒤 접속할 수 있습니다.",
+  "notice": "0.17.14 업데이트\n\n-농사 도와주는 짚 골렘 추가\n-한글팩 추가(리소스팩에서 적용바람)\n-던전 및 보스 추가 (기존 9종 ->30종)\n-청크 추가",
   "javaArgs": "-Xmx6G -Xms2G",
   "server": {
     "name": "SSTEAM 서버",
