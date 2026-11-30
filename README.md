@@ -2,6 +2,11 @@
 
 ASTRAL 실행기가 이 저장소의 `manifest.json`을 읽어 플레이어 PC를 자동 업데이트합니다.
 
+## 0.17.13 운영 서버 업데이트
+
+- [Chunky 1.4.23 Fabric](https://modrinth.com/plugin/chunky/version/RVFHfo1D)은 서버의 mods 폴더에만 설치합니다. 설치 후 관리자가 범위를 지정해야 청크 생성을 시작합니다.
+- 운영 서버가 전송하는 번역팩은 [ASTRAL-Korean-0.17.13.zip](resourcepack/ASTRAL-Korean-0.17.13.zip)이며 SHA-1은 `5802abc0e55506321bb343116b3c32e405231c1d`입니다. 기존 번역에 Bosses’Rise, Qliphoth Awakening, FDLib의 주요 문구를 추가했습니다.
+
 ## 0.17.11 호환 배포
 
 - [Windows 실행기 1.1.0](https://github.com/jun5289/astral-pack/raw/refs/heads/compat-0.17.11/download/ASTRAL-Launcher-0.17.11.zip)

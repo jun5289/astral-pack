@@ -1,5 +1,7 @@
-0.17.12 업데이트
+0.17.13 업데이트
 
+- 서버 한글팩 보강: Bosses’Rise와 Qliphoth Awakening 주요 아이템 및 설명
+- 서버에 청크 사전 생성 도구 Chunky 추가
 - Legendary Monsters 2.2.4 추가
 - Ars Nouveau 5.14.0
 - Bosses’Rise 2.1.2

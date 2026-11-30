@@ -1,6 +1,6 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.17.12",
+  "packVersion": "0.17.13",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
   "javaArgs": "-Xmx6G -Xms2G",
