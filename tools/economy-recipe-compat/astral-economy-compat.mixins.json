@@ -1,0 +1,1 @@
+{"required": true, "minVersion": "0.8", "package": "dev.astral.economycompat.mixin", "compatibilityLevel": "JAVA_21", "mixins": ["NativeGraphMixin", "CoreRecipeMixin"], "injectors": {"defaultRequire": 1}}

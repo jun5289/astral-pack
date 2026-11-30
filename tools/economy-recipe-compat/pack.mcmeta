@@ -1,0 +1,46 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "ASTRAL Economy Guard: restrict unsupported Ars loot recipes"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "ars_nouveau",
+        "path": "recipe/alakarkinos/desert_pyramid[.]json"
+      },
+      {
+        "namespace": "ars_nouveau",
+        "path": "recipe/alakarkinos/desert_well[.]json"
+      },
+      {
+        "namespace": "ars_nouveau",
+        "path": "recipe/alakarkinos/ocean_ruins_cold[.]json"
+      },
+      {
+        "namespace": "ars_nouveau",
+        "path": "recipe/alakarkinos/ocean_ruins_warm[.]json"
+      },
+      {
+        "namespace": "ars_nouveau",
+        "path": "recipe/alakarkinos/trail_ruins_common[.]json"
+      },
+      {
+        "namespace": "ars_nouveau",
+        "path": "recipe/alakarkinos/trail_ruins_rare[.]json"
+      },
+      {
+        "namespace": "ars_nouveau",
+        "path": "recipe/dispel_entity/blaze_powder[.]json"
+      },
+      {
+        "namespace": "ars_nouveau",
+        "path": "recipe/dispel_entity/wixie_shard[.]json"
+      },
+      {
+        "namespace": "ars_nouveau",
+        "path": "recipe/summon_ritual/bats[.]json"
+      }
+    ]
+  }
+}
