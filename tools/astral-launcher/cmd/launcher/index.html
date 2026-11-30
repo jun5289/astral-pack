@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>ASTRAL Launcher</title>
+<style>
+  :root {
+    --bg: #0d0f1a; --panel: #161a2b; --line: #2a3050; --text: #e8e9f3;
+    --muted: #9aa0bf; --gold: #e6c068; --gold-dark: #b8913d; --danger: #ff7a7a; --ok: #7ee0a5;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    background: radial-gradient(ellipse at 20% 0%, #26204a 0%, var(--bg) 60%) fixed;
+    color: var(--text); font-family: "Malgun Gothic", "Segoe UI", sans-serif;
+    user-select: none; overflow: hidden; display: flex; flex-direction: column;
+  }
+  header { padding: 26px 32px 8px; display: flex; align-items: baseline; gap: 14px; }
+  h1 { font-size: 30px; letter-spacing: 6px; color: var(--gold); text-shadow: 0 0 18px rgba(230,192,104,.35); }
+  .sub { color: var(--muted); font-size: 13px; }
+  main { flex: 1; display: grid; grid-template-columns: 1fr 260px; gap: 18px; padding: 12px 32px; min-height: 0; }
+  .card { background: rgba(22,26,43,.88); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; min-height: 0; }
+  .card h2 { font-size: 13px; color: var(--gold); letter-spacing: 2px; margin-bottom: 10px; }
+  #notice { white-space: pre-wrap; line-height: 1.6; font-size: 14px; overflow-y: auto; height: calc(100% - 26px); color: #d6d8e8; user-select: text; }
+  .side { display: flex; flex-direction: column; gap: 12px; }
+  .kv { font-size: 13px; color: var(--muted); line-height: 1.9; }
+  .kv b { color: var(--text); font-weight: 600; }
+  .linkbtn { background: none; border: 1px solid var(--line); color: var(--muted); border-radius: 6px; padding: 7px 10px; font-size: 12px; cursor: pointer; text-align: left; font-family: inherit; }
+  .linkbtn:hover { color: var(--text); border-color: var(--gold-dark); }
+  #updateBanner { display: none; border-color: var(--gold-dark); color: var(--gold); font-size: 13px; line-height: 1.5; }
+  footer { padding: 14px 32px 24px; display: flex; gap: 18px; align-items: center; }
+  .progress-wrap { flex: 1; }
+  #status { font-size: 13px; color: var(--muted); margin-bottom: 8px; min-height: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #status.error { color: var(--danger); white-space: normal; }
+  #status.ok { color: var(--ok); }
+  .bar { height: 10px; background: #0a0c16; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+  #fill { height: 100%; width: 0; background: linear-gradient(90deg, var(--gold-dark), var(--gold)); transition: width .15s; }
+  #fill.indeterminate { width: 30% !important; animation: slide 1.1s infinite ease-in-out; }
+  @keyframes slide { 0% { margin-left: -30%; } 100% { margin-left: 100%; } }
+  #start {
+    width: 200px; height: 58px; border: none; border-radius: 10px; font-size: 20px; font-weight: 700; letter-spacing: 3px;
+    background: linear-gradient(180deg, var(--gold), var(--gold-dark)); color: #1b1404; cursor: pointer; font-family: inherit;
+    box-shadow: 0 4px 22px rgba(230,192,104,.3);
+  }
+  #start:disabled { background: #2a2f47; color: #6d7393; box-shadow: none; cursor: default; }
+  #start:not(:disabled):hover { filter: brightness(1.08); }
+  #retry { display: none; height: 58px; padding: 0 16px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); color: var(--text); cursor: pointer; font-family: inherit; }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">ASTRAL CLASS</h1>
+  <span class="sub" id="packVersion"></span>
+</header>
+<main>
+  <section class="card">
+    <h2>공지 · 패치 노트</h2>
+    <div id="notice">업데이트 정보를 불러오는 중...</div>
+  </section>
+  <aside class="side">
+    <div class="card kv">
+      <div>서버 <b id="server">-</b></div>
+      <div>실행기 <b id="launcherVersion">-</b></div>
+    </div>
+    <div class="card" id="updateBanner"></div>
+    <button class="linkbtn" onclick="openGameFolder().catch(showError)">게임 폴더 열기</button>
+    <button class="linkbtn" onclick="openLogFolder().catch(showError)">오류 기록(로그) 폴더 열기</button>
+  </aside>
+</main>
+<footer>
+  <div class="progress-wrap">
+    <div id="status">준비 중...</div>
+    <div class="bar"><div id="fill"></div></div>
+  </div>
+  <button id="retry" onclick="beginUpdate()">다시 확인</button>
+  <button id="start" disabled onclick="start()">게임 시작</button>
+</footer>
+<script>
+  const $ = (id) => document.getElementById(id);
+  function setStatus(text, cls) { const s = $("status"); s.textContent = text; s.className = cls || ""; }
+  function fmtMB(n) { return (n / 1048576).toFixed(1) + "MB"; }
+  function showError(e) { setStatus(String(e && e.message || e), "error"); $("retry").style.display = "block"; }
+
+  window.onLauncherEvent = function (e) {
+    const fill = $("fill");
+    switch (e.type) {
+      case "notice":
+        $("notice").textContent = e.message || "공지가 없습니다.";
+        break;
+      case "status":
+        fill.classList.add("indeterminate");
+        setStatus(e.message);
+        break;
+      case "progress":
+        fill.classList.remove("indeterminate");
+        fill.style.width = (e.total > 0 ? Math.min(100, e.done / e.total * 100) : 0) + "%";
+        setStatus(`${e.message}  (${e.fileIndex}/${e.fileCount}, ${fmtMB(e.done)} / ${fmtMB(e.total)})`);
+        break;
+      case "done":
+        fill.classList.remove("indeterminate");
+        fill.style.width = "100%";
+        setStatus(e.message, "ok");
+        $("packVersion").textContent = "v" + e.packVersion;
+        $("server").textContent = e.server || "-";
+        $("start").disabled = false;
+        $("retry").style.display = "block";
+        if (e.launcherUpdate) {
+          const b = $("updateBanner");
+          b.textContent = "";
+          b.append(`새 실행기 ${e.launcherUpdate.version} 이(가) 나왔습니다. `);
+          const btn = document.createElement("button");
+          btn.className = "linkbtn"; btn.textContent = "다운로드 페이지 열기";
+          btn.style.marginTop = "8px";
+          btn.onclick = () => openLink(e.launcherUpdate.url).catch(showError);
+          b.append(btn);
+          b.style.display = "block";
+        }
+        break;
+      case "error":
+        fill.classList.remove("indeterminate");
+        fill.style.width = "0";
+        showError(e.message);
+        break;
+    }
+  };
+
+  function beginUpdate() {
+    $("start").disabled = true;
+    $("retry").style.display = "none";
+    setStatus("업데이트 확인 중...");
+    startUpdate().catch(showError);
+  }
+
+  async function start() {
+    $("start").disabled = true;
+    try {
+      await launchGame();
+      setStatus("공식 런처가 열립니다. 'ASTRAL CLASS' 가 선택된 상태에서 [플레이]를 누르면 서버로 바로 접속됩니다.", "ok");
+    } catch (e) { showError(e); }
+    setTimeout(() => { $("start").disabled = false; }, 4000);
+  }
+
+  window.addEventListener("DOMContentLoaded", async () => {
+    const info = await getInfo();
+    $("title").textContent = info.title;
+    $("launcherVersion").textContent = info.launcherVersion;
+    document.title = info.title + " Launcher";
+    if (info.configError) { $("notice").textContent = ""; showError(info.configError); return; }
+    beginUpdate();
+  });
+</script>
+</body>
+</html>

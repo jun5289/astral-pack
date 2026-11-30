@@ -1,0 +1,7 @@
+{
+  "manifestUrl": "https://raw.githubusercontent.com/YOUR_GITHUB_ID/astral-pack/main/manifest.json",
+  "title": "ASTRAL CLASS",
+  "profileKey": "astral-class",
+  "gameFolder": ".astralclass",
+  "icon": "Enchanting_Table"
+}
