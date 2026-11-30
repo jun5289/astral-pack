@@ -3,7 +3,7 @@
   "packVersion": "0.17.10",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
-  "notice": "0.17.10 업데이트 (11/29)\n\n[수정]\n- 게임 실행 시 Relics 크래시 수정\n- 서버 렉 개선\n\n[안내]\n- 접속 시 한글 리소스팩이 자동 적용됩니다",
+  "notice": "[새 실행기 1.1.0 안내]\n0.17.11 모드팩은 새 실행기에서 설치됩니다. 기존 실행기는 0.17.10을 계속 표시합니다.\n실행기 다운로드: https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/download/ASTRAL-Launcher-0.17.11.zip\n\n0.17.10 업데이트 (11/29)\n\n[수정]\n- 게임 실행 시 Relics 크래시 수정\n- 서버 렉 개선\n- 상점·경매장 검색창, 주식 터미널 입력창 한글 입력 지원\n- 상점 매입가 밸런스 조정 (재료를 사서 만들어 되파는 차익 차단)\n\n[안내]\n- 접속 시 한글 리소스팩이 자동 적용됩니다",
   "javaArgs": "-Xmx6G -Xms2G",
   "server": {
     "name": "SSTEAM 서버",

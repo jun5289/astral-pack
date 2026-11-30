@@ -1,3 +1,7 @@
+[새 실행기 1.1.0 안내]
+0.17.11 모드팩은 새 실행기에서 설치됩니다. 기존 실행기는 0.17.10을 계속 표시합니다.
+실행기 다운로드: https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/download/ASTRAL-Launcher-0.17.11.zip
+
 0.17.10 업데이트 (11/29)
 
 [수정]
