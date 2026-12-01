@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "astral_bosses_cinematic_fix",
+  "version": "${version}",
+  "name": "ASTRAL Bosses'Rise Cinematic Fix",
+  "description": "Releases a Bosses'Rise boss cutscene camera (hidden HUD/chat, frozen view) that never received its end signal on a multiplayer client.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.astral.cinematicfix.CinematicFixClient"] },
+  "depends": { "fabricloader": ">=0.16", "fabric-api": "*", "minecraft": "1.21.1" }
+}
