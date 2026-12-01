@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "astral_hud_rescue",
+  "version": "${version}",
+  "name": "ASTRAL HUD Rescue",
+  "description": "Releases stuck Diegesis station focus and Bosses'Rise cutscene cameras that keep the HUD, chat and F3 hidden on a multiplayer client.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.astral.cinematicfix.CinematicFixClient", "dev.astral.cinematicfix.DiegesisFocusRescue"] },
+  "depends": { "fabricloader": ">=0.16", "fabric-api": "*", "minecraft": "1.21.1" }
+}

@@ -47,8 +47,8 @@ public final class CinematicFixClient implements ClientModInitializer {
             LOG.info("Bosses'Rise not loaded; cinematic fix idle");
         }
         releaseKey = KeyBindingHelper.registerKeyBinding(new KeyBinding(
-                "key.astral_bosses_cinematic_fix.release", InputUtil.Type.KEYSYM, GLFW.GLFW_KEY_END,
-                "key.categories.astral_bosses_cinematic_fix"));
+                "key.astral_hud_rescue.release", InputUtil.Type.KEYSYM, GLFW.GLFW_KEY_END,
+                "key.categories.astral_hud_rescue"));
 
         ClientTickEvents.END_CLIENT_TICK.register(CinematicFixClient::onTick);
         ClientPlayConnectionEvents.JOIN.register((handler, sender, client) -> release(client, "joined a world", false));
@@ -60,8 +60,9 @@ public final class CinematicFixClient implements ClientModInitializer {
         while (releaseKey.wasPressed()) manual = true;
         if (manual) {
             release(client, "release key pressed", true);
+            DiegesisFocusRescue.forceReset(client, "release key pressed");
             if (client.player != null) {
-                client.player.sendMessage(Text.translatable("message.astral_bosses_cinematic_fix.released"), true);
+                client.player.sendMessage(Text.translatable("message.astral_hud_rescue.released"), true);
             }
             return;
         }

@@ -1,9 +1,9 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.17.17",
+  "packVersion": "0.17.18",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
-  "notice": "0.17.17 업데이트\n\n-보스 컷신 후 HUD·채팅이 사라지고 화면이 멈추는 문제 수정 (멈췄을 때 End 키로 수동 해제)\n\n-농사 도와주는 짚 골렘 추가\n-한글팩 추가(리소스팩에서 적용바람)\n-던전 및 보스 추가 (기존 9종 ->30종)\n-청크 추가\n-인벤토리·상자 정렬 및 같은 아이템 한꺼번에 넣기 추가\n-F3 및 HUD 표시 호환 개선\n-인챈트 효과 추가 및 숫돌에서 인챈트를 책으로 추출 가능",
+  "notice": "0.17.18 업데이트\n\n-요리 스테이션(Hands-On Delight) 사용 후 HUD·채팅·F3이 사라지는 문제 수정 (그래도 안 보이면 End 키)\n-보스 컷신 후 HUD·채팅이 사라지고 화면이 멈추는 문제 수정 (멈췄을 때 End 키로 수동 해제)\n\n-농사 도와주는 짚 골렘 추가\n-한글팩 추가(리소스팩에서 적용바람)\n-던전 및 보스 추가 (기존 9종 ->30종)\n-청크 추가\n-인벤토리·상자 정렬 및 같은 아이템 한꺼번에 넣기 추가\n-F3 및 HUD 표시 호환 개선\n-인챈트 효과 추가 및 숫돌에서 인챈트를 책으로 추출 가능",
   "javaArgs": "-Xmx6G -Xms2G",
   "server": {
     "name": "SSTEAM 서버",
@@ -182,10 +182,10 @@
       "side": "client"
     },
     {
-      "path": "mods/astral-bosses-cinematic-fix-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/files/mods/astral-bosses-cinematic-fix-1.0.0.jar",
-      "sha256": "e8b174ad3afd990beb761bcf4054c723dcdf0ca2008d0659f07b6727cb381866",
-      "size": 6224,
+      "path": "mods/astral-hud-rescue-1.1.0.jar",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/files/mods/astral-hud-rescue-1.1.0.jar",
+      "sha256": "acb8848c172b410533bf45f1a7bbd9976cd649b4634c73e3200beab39c43022d",
+      "size": 9581,
       "side": "client"
     },
     {
