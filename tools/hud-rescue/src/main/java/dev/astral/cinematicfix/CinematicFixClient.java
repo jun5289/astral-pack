@@ -24,7 +24,7 @@ import java.lang.reflect.Method;
  * options.hideGui forced on every frame until the game restarts. This mod releases that state.
  */
 public final class CinematicFixClient implements ClientModInitializer {
-    static final Logger LOG = LoggerFactory.getLogger("astral-cinematic-fix");
+    public static final Logger LOG = LoggerFactory.getLogger("astral-cinematic-fix");
 
     private static final String CAMERA_CLASS =
             "net.unusual.block_factorys_bosses.client.camera.BossesRiseClientCinematicCamera";

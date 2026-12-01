@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "dev.astral.cinematicfix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["JourneyMapWaypointFovMixin", "JourneyMapDecorationStateMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

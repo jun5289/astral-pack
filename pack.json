@@ -1,6 +1,6 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.17.18",
+  "packVersion": "0.17.19",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
   "javaArgs": "-Xmx6G -Xms2G",
@@ -15,7 +15,7 @@
   ],
   "clientOnlyFiles": [
     "mods/astral-ars-tooltip-compat-1.1.0.jar",
-    "mods/astral-hud-rescue-1.1.0.jar",
+    "mods/astral-hud-rescue-1.3.0.jar",
     "mods/astral-chat-hud-compat-1.0.0.jar",
     "mods/InventoryProfilesNext-fabric-1.21.1-2.2.3.jar",
     "mods/libIPN-fabric-1.21.1-6.6.3.jar"
