@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"astral_chorusling_compat","version":"1.0.0","name":"ASTRAL Chorusling Compatibility","environment":"server","depends":{"minecraft":"1.21.1","fabricloader":">=0.20.1","kilt":"21.1.19"},"mixins":["astral-chorusling-compat.mixins.json"]}

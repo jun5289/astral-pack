@@ -1,9 +1,9 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.17.19",
+  "packVersion": "0.17.20",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
-  "notice": "0.17.19 업데이트\n\n-JourneyMap 웨이포인트 때문에 HUD·채팅·핫바·Tab 목록이 안 보이던 문제 수정\n-요리 스테이션(Hands-On Delight) 사용 후 HUD·채팅·F3이 사라지는 문제 수정 (그래도 안 보이면 End 키)\n-보스 컷신 후 HUD·채팅이 사라지고 화면이 멈추는 문제 수정 (멈췄을 때 End 키로 수동 해제)\n\n-농사 도와주는 짚 골렘 추가\n-한글팩 추가(리소스팩에서 적용바람)\n-던전 및 보스 추가 (기존 9종 ->30종)\n-청크 추가\n-인벤토리·상자 정렬 및 같은 아이템 한꺼번에 넣기 추가\n-F3 및 HUD 표시 호환 개선\n-인챈트 효과 추가 및 숫돌에서 인챈트를 책으로 추출 가능",
+  "notice": "0.17.20 업데이트\n\n-코러스링 공격 중 서버가 종료되는 오류 수정\n-Chunk Loaders 추가\n\n0.17.19 업데이트\n\n-JourneyMap 웨이포인트 때문에 HUD·채팅·핫바·Tab 목록이 안 보이던 문제 수정\n-요리 스테이션(Hands-On Delight) 사용 후 HUD·채팅·F3이 사라지는 문제 수정 (그래도 안 보이면 End 키)\n-보스 컷신 후 HUD·채팅이 사라지고 화면이 멈추는 문제 수정 (멈췄을 때 End 키로 수동 해제)\n\n-농사 도와주는 짚 골렘 추가\n-한글팩 추가(리소스팩에서 적용바람)\n-던전 및 보스 추가 (기존 9종 ->30종)\n-청크 추가\n-인벤토리·상자 정렬 및 같은 아이템 한꺼번에 넣기 추가\n-F3 및 HUD 표시 호환 개선\n-인챈트 효과 추가 및 숫돌에서 인챈트를 책으로 추출 가능",
   "javaArgs": "-Xmx6G -Xms2G",
   "server": {
     "name": "SSTEAM 서버",
@@ -182,13 +182,6 @@
       "side": "client"
     },
     {
-      "path": "mods/astral-hud-rescue-1.3.0.jar",
-      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/files/mods/astral-hud-rescue-1.3.0.jar",
-      "sha256": "6deacc9000a83b1c605c638c3ea0f75484a0b197a15e045f0dd4fedd08ea7814",
-      "size": 13660,
-      "side": "client"
-    },
-    {
       "path": "mods/astral-chat-hud-compat-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/files/mods/astral-chat-hud-compat-1.0.0.jar",
       "sha256": "802ea5ae733461784cd8c0d5823c6e7ae7a5f34fd371cdec4fbadeea06ab0e08",
@@ -200,6 +193,13 @@
       "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/files/mods/astral-glitchy-mantle-compat-1.0.0.jar",
       "sha256": "bfd4f412e047468301501794eb96172ea45716bf5f75258a4dfa95c28b88bd12",
       "size": 2062
+    },
+    {
+      "path": "mods/astral-hud-rescue-1.3.0.jar",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/files/mods/astral-hud-rescue-1.3.0.jar",
+      "sha256": "6deacc9000a83b1c605c638c3ea0f75484a0b197a15e045f0dd4fedd08ea7814",
+      "size": 13660,
+      "side": "client"
     },
     {
       "path": "mods/balm-fabric-1.21.1-21.0.67.jar",
@@ -238,6 +238,12 @@
       "url": "https://cdn.modrinth.com/data/K01OU20C/versions/nLsCe2VD/cardinal-components-api-6.1.3.jar",
       "sha256": "302a8a4bc2e34cbffaf61af75ab5de47c06bfa159436665870ae61092b0f69a2",
       "size": 229645
+    },
+    {
+      "path": "mods/chunkloaders-1.2.9-fabric-mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/t1VgucWo/versions/gC8IvJwh/chunkloaders-1.2.9-fabric-mc1.21.1.jar",
+      "size": 150825,
+      "sha256": "c83dc3630b62e05150017f3846ccb316495a90d91be3e3e7edb41f57c44eee94"
     },
     {
       "path": "mods/citresewn-1.2.2+1.21.jar",
@@ -739,6 +745,18 @@
       "url": "https://cdn.modrinth.com/data/Lv51AjnX/versions/JS637pFx/strawgolem-fabric-1.21-2.2.2.jar",
       "sha256": "81b9961a3bfd5b4c7613e437eb9ce6fda1263e00dce0e1ffae1b43101b034bd7",
       "size": 2731634
+    },
+    {
+      "path": "mods/supermartijn642configlib-1.1.8-fabric-mc1.21.jar",
+      "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/euSlaAtA/supermartijn642configlib-1.1.8-fabric-mc1.21.jar",
+      "size": 206993,
+      "sha256": "63a29f2acf4be2c5ca89a81a046c1100111ad2865d9638f638e27ca161e7211c"
+    },
+    {
+      "path": "mods/supermartijn642corelib-1.1.26b-fabric-mc1.21.jar",
+      "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/UVzpofSp/supermartijn642corelib-1.1.26b-fabric-mc1.21.jar",
+      "size": 653183,
+      "sha256": "d7d1eca6c2dbaac7f8e13b762c28820d5251c4485b3616a1092370638035410d"
     },
     {
       "path": "mods/trinkets-3.10.0.jar",

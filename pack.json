@@ -1,6 +1,6 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.17.19",
+  "packVersion": "0.17.20",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
   "javaArgs": "-Xmx6G -Xms2G",
@@ -68,6 +68,21 @@
       "path": "mods/enchancement-1.21-r14.jar",
       "url": "https://cdn.modrinth.com/data/6hN1V6wJ/versions/YeiApIhe/enchancement-1.21-r14.jar",
       "sha256": "4cf547161d4bcffc59b5d3ab6962a624a69858d09db8f654354580ac7853b360"
+    },
+    {
+      "path": "mods/chunkloaders-1.2.9-fabric-mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/t1VgucWo/versions/gC8IvJwh/chunkloaders-1.2.9-fabric-mc1.21.1.jar",
+      "sha256": "c83dc3630b62e05150017f3846ccb316495a90d91be3e3e7edb41f57c44eee94"
+    },
+    {
+      "path": "mods/supermartijn642configlib-1.1.8-fabric-mc1.21.jar",
+      "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/euSlaAtA/supermartijn642configlib-1.1.8-fabric-mc1.21.jar",
+      "sha256": "63a29f2acf4be2c5ca89a81a046c1100111ad2865d9638f638e27ca161e7211c"
+    },
+    {
+      "path": "mods/supermartijn642corelib-1.1.26b-fabric-mc1.21.jar",
+      "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/UVzpofSp/supermartijn642corelib-1.1.26b-fabric-mc1.21.jar",
+      "sha256": "d7d1eca6c2dbaac7f8e13b762c28820d5251c4485b3616a1092370638035410d"
     }
   ],
   "launcher": {

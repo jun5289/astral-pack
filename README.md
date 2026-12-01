@@ -2,6 +2,11 @@
 
 ASTRAL 실행기가 이 저장소의 `manifest.json`을 읽어 플레이어 PC를 자동 업데이트합니다.
 
+## 0.17.20 운영 서버 업데이트
+
+- [Chunk Loaders 1.2.9](https://modrinth.com/mod/chunk-loaders/version/gC8IvJwh)와 SuperMartijn642 Core Lib 및 Config Lib를 서버와 클라이언트에 적용합니다.
+- [코러스링 호환 JAR](download/astral-chorusling-compat-1.0.0.jar)은 Legendary Monsters 2.2.4를 사용하는 서버의 mods 폴더에만 추가합니다. SHA-256은 `77b8d175d358cce710f6ccfb9cce734cada30a7a531ebc631da958dc6f1cf675`입니다. 서버의 경제 보호 승인 목록도 갱신해야 합니다.
+
 ## 0.17.16 운영 서버 업데이트
 
 - [Enchancement](https://modrinth.com/mod/enchancement/version/YeiApIhe)는 서버와 클라이언트에 적용합니다. 기본 제공 설정은 기존 인챈트의 레벨과 개수 제한을 유지합니다.
