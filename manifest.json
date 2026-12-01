@@ -1,9 +1,9 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.17.15",
+  "packVersion": "0.17.16",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
-  "notice": "0.17.15 업데이트\n\n-농사 도와주는 짚 골렘 추가\n-한글팩 추가(리소스팩에서 적용바람)\n-던전 및 보스 추가 (기존 9종 ->30종)\n-청크 추가\n-인벤토리·상자 정렬 및 같은 아이템 한꺼번에 넣기 추가",
+  "notice": "0.17.16 업데이트\n\n-농사 도와주는 짚 골렘 추가\n-한글팩 추가(리소스팩에서 적용바람)\n-던전 및 보스 추가 (기존 9종 ->30종)\n-청크 추가\n-인벤토리·상자 정렬 및 같은 아이템 한꺼번에 넣기 추가\n-F3 및 HUD 표시 호환 개선\n-인챈트 효과 추가 및 숫돌에서 인챈트를 책으로 추출 가능",
   "javaArgs": "-Xmx6G -Xms2G",
   "server": {
     "name": "SSTEAM 서버",
@@ -14,6 +14,13 @@
     "mods"
   ],
   "files": [
+    {
+      "path": "config/enchancement.json",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/files/config/enchancement.json",
+      "size": 874,
+      "sha256": "1c5bec0cf34f6eec123197c53c03f2b413f3a219a30986adf1f3c940c6d47071",
+      "overwrite": false
+    },
     {
       "path": "mods/BOMD-1.10.2-1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/du3UfiLL/versions/aSCbUUL1/BOMD-1.10.2-1.21.1.jar",
@@ -86,13 +93,6 @@
       "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/auto/mods/GlitchCore-fabric-1.21.1-2.1.0.2.jar",
       "sha256": "9eb2eff5bec5e2084aa272522058001008c83e994babe4e31f9f87e92e21d986",
       "size": 329237
-    },
-    {
-      "path": "mods/ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/aLnBqxFW/ImmediatelyFast-Fabric-1.6.15%2B1.21.1.jar",
-      "sha256": "9c391f0864caf9083cac98e44b1ab6235e45fbf340efda5ba75e0a21929d05d5",
-      "size": 342235,
-      "side": "client"
     },
     {
       "path": "mods/InventoryProfilesNext-fabric-1.21.1-2.2.3.jar",
@@ -337,6 +337,12 @@
       "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/auto/mods/emerald-economy-0.6.4.jar",
       "sha256": "c7c308824b57ae12c519976af8112662a52093c1f13451be6ee53747efb92565",
       "size": 16860424
+    },
+    {
+      "path": "mods/enchancement-1.21-r14.jar",
+      "url": "https://cdn.modrinth.com/data/6hN1V6wJ/versions/YeiApIhe/enchancement-1.21-r14.jar",
+      "size": 1769700,
+      "sha256": "4cf547161d4bcffc59b5d3ab6962a624a69858d09db8f654354580ac7853b360"
     },
     {
       "path": "mods/endrem-fabric-1.21.X-6.0.2.jar",

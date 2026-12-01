@@ -2,6 +2,12 @@
 
 ASTRAL 실행기가 이 저장소의 `manifest.json`을 읽어 플레이어 PC를 자동 업데이트합니다.
 
+## 0.17.16 운영 서버 업데이트
+
+- [Enchancement](https://modrinth.com/mod/enchancement/version/YeiApIhe)는 서버와 클라이언트에 적용합니다. 기본 제공 설정은 기존 인챈트의 레벨과 개수 제한을 유지합니다.
+- [Grind Enchantments](https://modrinth.com/mod/grind-enchantments/version/fQ1HXxD4)는 운영 서버에만 설치합니다.
+- F3와 HUD 표시 호환을 위해 클라이언트 목록에서 ImmediatelyFast를 제거했습니다.
+
 ## 0.17.14 운영 서버 업데이트
 
 - [Straw Golem Updated 2.2.2](https://modrinth.com/mod/straw-golem-rebaled-updated/version/JS637pFx)는 서버와 실행기에 적용하며 기존 GeckoLib를 사용합니다.
