@@ -2,6 +2,10 @@
 
 ASTRAL 실행기가 이 저장소의 `manifest.json`을 읽어 플레이어 PC를 자동 업데이트합니다.
 
+## 0.17.21 운영 서버 업데이트
+
+- [Too Cheap! 1.4.1](https://modrinth.com/mod/too-cheap/version/B9F9mipV)을 서버와 실행기에 적용합니다. 모루의 40레벨 제한을 풀되 필요한 경험치와 기존 비용 계산은 유지합니다.
+
 ## 0.17.20 운영 서버 업데이트
 
 - [서기관 호환 패치 1.0.1](download/astral-ars-scribes-compat-1.0.1.jar)은 서버 전용입니다. 기존 1.0.0을 교체하고 경제 보호 승인 목록을 갱신합니다. 주입 챔버에서 아이템을 꺼낼 때 발생하던 서버 오류를 수정합니다. SHA-256 `a3cb1d297e9bae967c38be19b647314af90fbf61b1d2bfc9a9cb758d18584827`.

@@ -1,9 +1,9 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.17.20",
+  "packVersion": "0.17.21",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
-  "notice": "0.17.20 업데이트\n\n-코러스링 공격 중 서버가 종료되는 오류 수정\n-Chunk Loaders 추가\n\n0.17.19 업데이트\n\n-JourneyMap 웨이포인트 때문에 HUD·채팅·핫바·Tab 목록이 안 보이던 문제 수정\n-요리 스테이션(Hands-On Delight) 사용 후 HUD·채팅·F3이 사라지는 문제 수정 (그래도 안 보이면 End 키)\n-보스 컷신 후 HUD·채팅이 사라지고 화면이 멈추는 문제 수정 (멈췄을 때 End 키로 수동 해제)\n\n-농사 도와주는 짚 골렘 추가\n-한글팩 추가(리소스팩에서 적용바람)\n-던전 및 보스 추가 (기존 9종 ->30종)\n-청크 추가\n-인벤토리·상자 정렬 및 같은 아이템 한꺼번에 넣기 추가\n-F3 및 HUD 표시 호환 개선\n-인챈트 효과 추가 및 숫돌에서 인챈트를 책으로 추출 가능",
+  "notice": "0.17.21 업데이트\n\n-모루에서 40레벨 이상이어도 필요한 경험치가 있으면 작업 가능\n\n0.17.20 업데이트\n\n-코러스링 공격 중 서버가 종료되는 오류 수정\n-Chunk Loaders 추가\n\n0.17.19 업데이트\n\n-JourneyMap 웨이포인트 때문에 HUD·채팅·핫바·Tab 목록이 안 보이던 문제 수정\n-요리 스테이션(Hands-On Delight) 사용 후 HUD·채팅·F3이 사라지는 문제 수정 (그래도 안 보이면 End 키)\n-보스 컷신 후 HUD·채팅이 사라지고 화면이 멈추는 문제 수정 (멈췄을 때 End 키로 수동 해제)\n\n-농사 도와주는 짚 골렘 추가\n-한글팩 추가(리소스팩에서 적용바람)\n-던전 및 보스 추가 (기존 9종 ->30종)\n-청크 추가\n-인벤토리·상자 정렬 및 같은 아이템 한꺼번에 넣기 추가\n-F3 및 HUD 표시 호환 개선\n-인챈트 효과 추가 및 숫돌에서 인챈트를 책으로 추출 가능",
   "javaArgs": "-Xmx6G -Xms2G",
   "server": {
     "name": "SSTEAM 서버",
@@ -757,6 +757,12 @@
       "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/UVzpofSp/supermartijn642corelib-1.1.26b-fabric-mc1.21.jar",
       "size": 653183,
       "sha256": "d7d1eca6c2dbaac7f8e13b762c28820d5251c4485b3616a1092370638035410d"
+    },
+    {
+      "path": "mods/too-cheap-1.4.1+mc1.21.jar",
+      "url": "https://cdn.modrinth.com/data/yxIf0Dct/versions/B9F9mipV/too-cheap-1.4.1%2Bmc1.21.jar",
+      "size": 20166,
+      "sha256": "84d20b002dbfd14ebcc3a4f1e1fecfd87788455d2a3528d5237b125acaa65c67"
     },
     {
       "path": "mods/trinkets-3.10.0.jar",

@@ -1,6 +1,6 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.17.20",
+  "packVersion": "0.17.21",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
   "javaArgs": "-Xmx6G -Xms2G",
@@ -83,6 +83,11 @@
       "path": "mods/supermartijn642corelib-1.1.26b-fabric-mc1.21.jar",
       "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/UVzpofSp/supermartijn642corelib-1.1.26b-fabric-mc1.21.jar",
       "sha256": "d7d1eca6c2dbaac7f8e13b762c28820d5251c4485b3616a1092370638035410d"
+    },
+    {
+      "path": "mods/too-cheap-1.4.1+mc1.21.jar",
+      "url": "https://cdn.modrinth.com/data/yxIf0Dct/versions/B9F9mipV/too-cheap-1.4.1%2Bmc1.21.jar",
+      "sha256": "84d20b002dbfd14ebcc3a4f1e1fecfd87788455d2a3528d5237b125acaa65c67"
     }
   ],
   "launcher": {
