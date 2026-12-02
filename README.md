@@ -2,6 +2,10 @@
 
 ASTRAL 실행기가 이 저장소의 `manifest.json`을 읽어 플레이어 PC를 자동 업데이트합니다.
 
+## 0.18.1 실행기 업데이트
+
+- [Grind Enchantments 4.0.0](https://modrinth.com/mod/grind-enchantments/version/fQ1HXxD4)을 실행기에 추가해 숫돌에서 인챈트 추출에 필요한 경험치 레벨을 표시합니다.
+
 ## 0.17.21 운영 서버 업데이트
 
 - [Too Cheap! 1.4.1](https://modrinth.com/mod/too-cheap/version/B9F9mipV)을 서버와 실행기에 적용합니다. 모루의 40레벨 제한을 풀되 필요한 경험치와 기존 비용 계산은 유지합니다.
