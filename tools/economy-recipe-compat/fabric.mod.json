@@ -1,1 +1,15 @@
-{"schemaVersion": 1, "id": "astral_economy_recipe_compat", "version": "0.2.0", "name": "Astral Economy Recipe Compatibility", "environment": "server", "depends": {"minecraft": "1.21.1", "ssteam_economy_guard": "1.0.6", "kilt": "21.1.19"}, "mixins": ["astral-economy-compat.mixins.json"]}
+{
+  "schemaVersion": 1,
+  "id": "astral_economy_recipe_compat",
+  "version": "0.3.0",
+  "name": "Astral Economy Recipe Compatibility",
+  "environment": "server",
+  "depends": {
+    "minecraft": "1.21.1",
+    "ssteam_economy_guard": "1.0.6",
+    "kilt": "21.1.19"
+  },
+  "mixins": [
+    "astral-economy-compat.mixins.json"
+  ]
+}
