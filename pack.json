@@ -1,6 +1,6 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.18.1",
+  "packVersion": "0.18.2",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
   "javaArgs": "-Xmx6G -Xms2G",
@@ -14,7 +14,7 @@
     "mods"
   ],
   "clientOnlyFiles": [
-    "mods/grind-enchantments-4.0.0+1.21.1.jar",
+    "mods/grind-enchantments-4.0.0+1.21.1-astral.1.jar",
     "mods/astral-ars-tooltip-compat-1.1.0.jar",
     "mods/astral-hud-rescue-1.3.0.jar",
     "mods/astral-chat-hud-compat-1.0.0.jar",
@@ -34,9 +34,9 @@
   ],
   "external": [
     {
-      "path": "mods/grind-enchantments-4.0.0+1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/WC4UgDcZ/versions/fQ1HXxD4/grind-enchantments-4.0.0%2B1.21.1.jar",
-      "sha256": "61dc4e270113e4cc20af3a23ee8b8d2fe7ae8c71fcc3f2ff975f536574365c31"
+      "path": "mods/grind-enchantments-4.0.0+1.21.1-astral.1.jar",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/download/grind-enchantments-4.0.0%2B1.21.1-astral.1.jar",
+      "sha256": "a3ab5dfc8e991bd642fb8a79ff80c6283e21da390051cad1798dfda35f085b0d"
     },
     {
       "path": "mods/ars_nouveau-1.21.1-5.14.0.jar",

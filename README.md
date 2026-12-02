@@ -2,6 +2,10 @@
 
 ASTRAL 실행기가 이 저장소의 `manifest.json`을 읽어 플레이어 PC를 자동 업데이트합니다.
 
+## 0.18.2 실행기 업데이트
+
+- 숫돌의 인챈트 추출 비용을 정렬 버튼 위로 옮겼습니다. [수정본 소스 및 빌드 방법](tools/grindstone-cost-layout/README.md)
+
 ## 0.18.1 실행기 업데이트
 
 - [Grind Enchantments 4.0.0](https://modrinth.com/mod/grind-enchantments/version/fQ1HXxD4)을 실행기에 추가해 숫돌에서 인챈트 추출에 필요한 경험치 레벨을 표시합니다.
