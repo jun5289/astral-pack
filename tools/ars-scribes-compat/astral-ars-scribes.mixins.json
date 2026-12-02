@@ -1,0 +1,2 @@
+{"required":true,"minVersion":"0.8","package":"dev.astral.scribescompat","compatibilityLevel":"JAVA_21","mixins":["ScribesTileMixin","ImbuementTileMixin"],"injectors":{"defaultRequire":1}}
+

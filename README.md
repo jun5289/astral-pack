@@ -4,6 +4,8 @@ ASTRAL 실행기가 이 저장소의 `manifest.json`을 읽어 플레이어 PC�
 
 ## 0.17.20 운영 서버 업데이트
 
+- [서기관 호환 패치 1.0.1](download/astral-ars-scribes-compat-1.0.1.jar)은 서버 전용입니다. 기존 1.0.0을 교체하고 경제 보호 승인 목록을 갱신합니다. 주입 챔버에서 아이템을 꺼낼 때 발생하던 서버 오류를 수정합니다. SHA-256 `a3cb1d297e9bae967c38be19b647314af90fbf61b1d2bfc9a9cb758d18584827`.
+
 - [Chunk Loaders 1.2.9](https://modrinth.com/mod/chunk-loaders/version/gC8IvJwh)와 SuperMartijn642 Core Lib 및 Config Lib를 서버와 클라이언트에 적용합니다.
 - [코러스링 호환 JAR](download/astral-chorusling-compat-1.0.0.jar)은 Legendary Monsters 2.2.4를 사용하는 서버의 mods 폴더에만 추가합니다. SHA-256은 `77b8d175d358cce710f6ccfb9cce734cada30a7a531ebc631da958dc6f1cf675`입니다. 서버의 경제 보호 승인 목록도 갱신해야 합니다.
 
