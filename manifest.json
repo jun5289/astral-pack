@@ -1,9 +1,9 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.18.4",
+  "packVersion": "0.18.5",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
-  "notice": "0.18.4 업데이트\n\n- 토트의 비전 2차: 직접 마신 이로운 물약의 지속 시간이 2배로 늘어납니다. 즉시 효과는 제외됩니다.\n- 양조 완료 시 물약을 추가로 받던 효과가 교체되었습니다.",
+  "notice": "0.18.5 클라이언트 업데이트\n\n- 월드 렌더링 중 글리치 망토 효과와 덧입기·Cataclysm 장비가 겹칠 때 발생하던 튕김을 방지합니다.\n- 호환 패치는 글리치 망토의 화면 효과를 끕니다.",
   "javaArgs": "-Xmx6G -Xms2G",
   "server": {
     "name": "SSTEAM 서버",
@@ -828,10 +828,10 @@
       "side": "client"
     },
     {
-      "path": "mods/astral-glitchy-mantle-compat-1.1.0.jar",
-      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/files/mods/astral-glitchy-mantle-compat-1.1.0.jar",
-      "sha256": "8e7878b178dd75fc8198af18b655d4d5c0eefdfd142f0722eae483d12c3c345a",
-      "size": 3126,
+      "path": "mods/astral-glitchy-mantle-compat-1.1.2.jar",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/files/mods/astral-glitchy-mantle-compat-1.1.2.jar",
+      "sha256": "9ff2debc5ca2724655365023c1c04c0a3d2c56d41d30a4b663af11f2f4edee67",
+      "size": 2872,
       "side": "client"
     },
     {

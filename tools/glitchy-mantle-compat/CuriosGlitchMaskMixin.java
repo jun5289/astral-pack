@@ -1,7 +1,5 @@
 package dev.astral.reliccompat;
 
-import net.minecraft.class_310;
-import net.minecraft.class_437;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Pseudo;
 import org.spongepowered.asm.mixin.injection.At;
@@ -16,10 +14,7 @@ abstract class CuriosGlitchMaskMixin {
             at = @At("HEAD"),
             cancellable = true
     )
-    private static void astral$skipMaskInCuriosScreen(CallbackInfo callback) {
-        class_437 screen = class_310.method_1551().field_1755;
-        if (screen != null && screen.getClass().getName().equals("top.theillusivec4.curios.client.gui.CuriosScreen")) {
-            callback.cancel();
-        }
+    private static void astral$skipGlitchMask(CallbackInfo callback) {
+        callback.cancel();
     }
 }
