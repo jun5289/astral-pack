@@ -1,9 +1,9 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.18.3",
+  "packVersion": "0.18.4",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
-  "notice": "0.18.3 업데이트\n\n- 건축 완드, Ars Elemental, Ars Additions 추가\n- 신규 모드 한글팩은 서버 접속 시 적용할 수 있어요.\n- 서버 안정화 및 경제 보호 호환 보강",
+  "notice": "0.18.4 업데이트\n\n- 토트의 비전 2차: 직접 마신 이로운 물약의 지속 시간이 2배로 늘어납니다. 즉시 효과는 제외됩니다.\n- 양조 완료 시 물약을 추가로 받던 효과가 교체되었습니다.",
   "javaArgs": "-Xmx6G -Xms2G",
   "server": {
     "name": "SSTEAM 서버",
@@ -169,10 +169,10 @@
       "size": 337989
     },
     {
-      "path": "mods/ai-jobs-0.17.10.jar",
-      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/files/mods/ai-jobs-0.17.10.jar",
-      "sha256": "4172d45efd08e6585c6d105e0472161af09a926f81129ca6aca6573bce2ce964",
-      "size": 101472367
+      "path": "mods/ai-jobs-0.17.11.jar",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/files/mods/ai-jobs-0.17.11.jar",
+      "sha256": "c3c87a05ddbd2dc5a92f89fd112593d3471f9a3e42f83069536b4d2f861b4082",
+      "size": 101472464
     },
     {
       "path": "mods/animatica-0.6.1+1.21.jar",
