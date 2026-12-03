@@ -111,6 +111,29 @@ abstract class NativeGraphMixin {
 
     private boolean astral$recordDimensionRecipe(String id, String serializer, JsonObject recipe) {
         switch (serializer) {
+            case "ars_additions:imbue_scroll" -> m.edge(id,
+                    List.of(astral$slot(new JsonPrimitive("ars_nouveau:spell_parchment"), 1)),
+                    Map.of("ars_additions:imbued_spell_parchment", 1L), serializer);
+            case "ars_additions:bulk_scribing" -> {
+                // Blank parchment changes item type; the other targets retain their item identity.
+                m.edge(id, List.of(astral$slot(new JsonPrimitive("ars_nouveau:blank_parchment"), 1)),
+                        Map.of("ars_nouveau:spell_parchment", 1L), serializer);
+            }
+            case "ars_additions:charm_charging", "ars_elemental:netherite_upgrade" ->
+                m.coverage.merge("astral_nonproducing_transform", 1, Integer::sum);
+            case "ars_additions:locate_structure" ->
+                m.coverage.merge("astral_structure_lookup", 1, Integer::sum);
+            case "ars_elemental:head_cut" -> {
+                // Beheading is a mob-drop path, with no priced consumed item.
+                for (String item : astral$checkedOutput(recipe.get("output"), id).keySet()) {
+                    m.quarantine.putIfAbsent(item, "Unpriced beheading drop: " + id);
+                }
+            }
+            case "ars_additions:source_spawner" -> {
+                // This serializer configures the spawned entity, not an inventory output.
+                // Keep the existing loot policies for the entity and leave the mob rules intact.
+                m.coverage.merge("astral_entity_spawn_rule", 1, Integer::sum);
+            }
             case "eternal_starlight:accessory_combination" -> {
                 // Copies one equipment item and attaches the consumed accessory as a component.
                 m.coverage.merge("astral_nonproducing_transform", 1, Integer::sum);

@@ -1,6 +1,6 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.18.2",
+  "packVersion": "0.18.3-rc",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
   "notice": "1.8 업데이트\n\n- 서버 최적화\n- 숫돌에서 인챈트 추출 비용을 정렬 버튼 위에 표시\n- 영원한 별빛, 이면 세계, 범블존 차원 추가\n- 새 차원의 주요 아이템, 보스, 포털 한글 번역 추가\n- 사망해도 덧입기 슬롯에 장착한 스킨 유지\n- Void Forge, 글리치 망토, 덧입기를 함께 사용한 상태에서 장신구 창이 튕기던 문제 수정\n- 새 차원 모드의 시작·데이터 오류 수정 및 경제 가드 조합 호환 업데이트\n- 서버 시뮬레이션 거리 6 → 4로 조정 (시야 거리 8 유지)\n\n차원 입장 안내는 GitHub의 1.8 입장 가이드를 참고해 주세요.",
@@ -14,6 +14,32 @@
     "mods"
   ],
   "files": [
+    {
+      "path": "mods/ConstructionSticks-1.21.1-1.5.0.jar",
+      "url": "https://cdn.modrinth.com/data/ooyjDLZt/versions/5dwDOCYP/ConstructionSticks-1.21.1-1.5.0.jar",
+      "sha256": "b226f8b4c31d65f1aba7af22a6f840abda7ef1d3ba38706fb793606c6d00ee19",
+      "size": 264739
+    },
+    {
+      "path": "mods/ars_additions-1.21.1-21.3.0.jar",
+      "url": "https://cdn.modrinth.com/data/GYK6Gk8R/versions/aQ0r5GD2/ars_additions-1.21.1-21.3.0.jar",
+      "sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "size": 1458261
+    },
+    {
+      "path": "mods/ars_elemental-1.21.1-0.7.10.4-astral-qa.jar",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/refs/heads/release/0.18.3-rc/download/ars_elemental-1.21.1-0.7.10.4-astral-qa.jar",
+      "sha256": "f3734a721016064696bcd7e96451e77531972809c7b15921327587aed67d02e5",
+      "size": 2267492
+    },
+    {
+      "path": "resourcepacks/ASTRAL-Korean-0.18.3.zip",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/refs/heads/release/0.18.3-rc/resourcepack/ASTRAL-Korean-0.18.3.zip",
+      "sha256": "27d6e83015804453f2ba0c54359a7ecfcc7d8c2c80b3a99510623bec3041ed98",
+      "size": 201788,
+      "side": "client",
+      "overwrite": false
+    },
     {
       "path": "mods/grind-enchantments-4.0.0+1.21.1-astral.1.jar",
       "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/download/grind-enchantments-4.0.0%2B1.21.1-astral.1.jar",
