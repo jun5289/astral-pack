@@ -1,6 +1,6 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.18.3-rc",
+  "packVersion": "0.18.3",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
   "javaArgs": "-Xmx6G -Xms2G",
@@ -47,12 +47,12 @@
     },
     {
       "path": "mods/ars_elemental-1.21.1-0.7.10.4-astral-qa.jar",
-      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/refs/heads/release/0.18.3-rc/download/ars_elemental-1.21.1-0.7.10.4-astral-qa.jar",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/4dabb95186d3929e8fdca81490f61db85b73c669/download/ars_elemental-1.21.1-0.7.10.4-astral-qa.jar",
       "sha256": "f3734a721016064696bcd7e96451e77531972809c7b15921327587aed67d02e5"
     },
     {
       "path": "resourcepacks/ASTRAL-Korean-0.18.3.zip",
-      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/refs/heads/release/0.18.3-rc/resourcepack/ASTRAL-Korean-0.18.3.zip",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/4dabb95186d3929e8fdca81490f61db85b73c669/resourcepack/ASTRAL-Korean-0.18.3.zip",
       "sha256": "27d6e83015804453f2ba0c54359a7ecfcc7d8c2c80b3a99510623bec3041ed98"
     },
     {

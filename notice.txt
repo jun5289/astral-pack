@@ -1,4 +1,4 @@
-0.18.3 출시 후보
+0.18.3 업데이트
 
 - 건축 완드 추가
 - Ars Elemental · Ars Additions 추가
