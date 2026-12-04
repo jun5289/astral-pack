@@ -1,9 +1,9 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.18.5",
+  "packVersion": "0.19.0",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
-  "notice": "0.18.5 클라이언트 업데이트\n\n- 월드 렌더링 중 글리치 망토 효과와 덧입기·Cataclysm 장비가 겹칠 때 발생하던 튕김을 방지합니다.\n- 호환 패치는 글리치 망토의 화면 효과를 끕니다.",
+  "notice": "1.9 업데이트\n\n- Formidulus, Soulscraft: Tarnished Legacy, CarianStyle 추가\n- 신규 모드와 기존 모드 일부 한글 번역 보완\n- Revaulting 업적을 완료해도 돌풍구, 브리즈 막대, 무거운 코어의 상점 잠금이 유지되던 문제 수정",
   "javaArgs": "-Xmx6G -Xms2G",
   "server": {
     "name": "SSTEAM 서버",
@@ -408,12 +408,6 @@
       "sha256": "6fb781713b49dfeabad53fdd40c83272bd3b97c42ee22572ed8b97fd0bb6c8d9",
       "size": 1533920,
       "side": "client"
-    },
-    {
-      "path": "mods/fabric-api-0.116.14+1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/aUrTRV7H/fabric-api-0.116.14%2B1.21.1.jar",
-      "sha256": "333f15bceb117a0ac41e3396eac9873fa6c325c31e746d679809f9a7a0228196",
-      "size": 2451978
     },
     {
       "path": "mods/fabric-language-kotlin-1.13.12+kotlin.2.4.0.jar",
@@ -882,6 +876,30 @@
       "sha256": "3abba696287d3cb379e26015d055427f1522d749e0885f94b5ee4de7422ecc1e",
       "size": 83541368,
       "side": "client"
+    },
+    {
+      "path": "mods/fabric-api-0.116.18+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/5SwzqWUu/fabric-api-0.116.18%2B1.21.1.jar",
+      "sha256": "1cb46442dda6d3be9979a2619610eb1c1f6641cd7ed7cb3eec058589ce9eed46",
+      "size": 2453884
+    },
+    {
+      "path": "mods/formidulus-0.1.2-beta.jar",
+      "url": "https://cdn.modrinth.com/data/VOFv2Rsg/versions/KPdKLHjS/formidulus-0.1.2-beta.jar",
+      "sha256": "9e30d607348e2284de113af5ebea475e3d8a945152fa051592b229854c80c8a8",
+      "size": 25841058
+    },
+    {
+      "path": "mods/CarianStyle-fabric-1.21.1-2.5.0.jar",
+      "url": "https://cdn.modrinth.com/data/Q9ExBKXS/versions/NsTwtZOy/CarianStyle-fabric-1.21.1-2.5.0.jar",
+      "sha256": "172f01d7d6029c3066c5fa5bca52f2331bf8526ca953d1e20b044d476218d392",
+      "size": 3629451
+    },
+    {
+      "path": "mods/soulscraft-tarnished-legacy-fabric-1.3.2.jar",
+      "url": "https://cursemaven.com/curse/maven/soulscraft-tarnished-legacy-1643668/9743022/soulscraft-tarnished-legacy-1643668-9743022.jar",
+      "sha256": "b435c5ce3f7defca76c99a1e402b6f719011b83c86761cca342cb7ab93be38e2",
+      "size": 509530
     }
   ],
   "launcher": {
