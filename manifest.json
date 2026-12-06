@@ -1,9 +1,9 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.20.2",
+  "packVersion": "0.20.3",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
-  "notice": "2.0.2 유물 호환 패치\n\n- 폭군의 가면 등 More Relics 장신구 장착 중 서버가 종료되던 문제를 수정했습니다.\n- Relics 0.12.12의 중복 유물 분해 기능을 유지합니다.",
+  "notice": "2.0.3 배낭 호환 패치\n\n- Sophisticated Backpacks 배낭을 가진 상태로 접속하면 연결이 끊기던 문제를 수정했습니다.",
   "javaArgs": "-Xmx6G -Xms2G",
   "server": {
     "name": "SSTEAM 서버",
@@ -956,10 +956,10 @@
       "size": 2101
     },
     {
-      "path": "mods/astral-relic-attributes-compat-0.1.0.jar",
-      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/download/astral-relic-attributes-compat-0.1.0.jar",
-      "sha256": "49343599fdafd73138d82fe61b3880adf657a8fa10fe616d474b60afd6ca5776",
-      "size": 5199
+      "path": "mods/astral-relic-attributes-compat-0.1.1.jar",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/download/astral-relic-attributes-compat-0.1.1.jar",
+      "sha256": "3ea76652f64f7f8e7357f6126a9d43db672516f00442c9271b6432148a8c7dc1",
+      "size": 5906
     }
   ],
   "launcher": {
