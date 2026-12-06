@@ -1,9 +1,9 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.20.1",
+  "packVersion": "0.20.2",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
-  "notice": "2.0.1 유물 업데이트\n\n- 중복 유물을 분해해 같은 종류의 랭크 포인트를 얻을 수 있습니다.\n- 기존 유물의 레벨, 랭크, 경험치는 유지됩니다. 수동 능력 강화 포인트는 폐지되며 능력치가 다시 계산됩니다.",
+  "notice": "2.0.2 유물 호환 패치\n\n- 폭군의 가면 등 More Relics 장신구 장착 중 서버가 종료되던 문제를 수정했습니다.\n- Relics 0.12.12의 중복 유물 분해 기능을 유지합니다.",
   "javaArgs": "-Xmx6G -Xms2G",
   "server": {
     "name": "SSTEAM 서버",
@@ -954,6 +954,12 @@
       "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/download/astral-framed-tank-compat-0.1.0.jar",
       "sha256": "74d9fd651385e04edb222a14eea0e442825b83caea2f586b51b1dd3b1f2e9dce",
       "size": 2101
+    },
+    {
+      "path": "mods/astral-relic-attributes-compat-0.1.0.jar",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/download/astral-relic-attributes-compat-0.1.0.jar",
+      "sha256": "49343599fdafd73138d82fe61b3880adf657a8fa10fe616d474b60afd6ca5776",
+      "size": 5199
     }
   ],
   "launcher": {
