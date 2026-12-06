@@ -1,9 +1,9 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.19.0",
+  "packVersion": "0.20.0",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
-  "notice": "1.9 업데이트\n\n- Formidulus, Soulscraft: Tarnished Legacy, CarianStyle 추가\n- 신규 모드와 기존 모드 일부 한글 번역 보완\n- Revaulting 업적을 완료해도 돌풍구, 브리즈 막대, 무거운 코어의 상점 잠금이 유지되던 문제 수정",
+  "notice": "2.0 업데이트\n\n- FramedBlocks, Chisels & Bits, Block Variants 건축 모드 추가\n- Iron’s Spells ’n Spellbooks 및 Ars 연동 추가\n- 새 모드 한글 번역과 블록 탭 구매 전용 품목 631개 추가",
   "javaArgs": "-Xmx6G -Xms2G",
   "server": {
     "name": "SSTEAM 서버",
@@ -900,6 +900,60 @@
       "url": "https://cursemaven.com/curse/maven/soulscraft-tarnished-legacy-1643668/9743022/soulscraft-tarnished-legacy-1643668-9743022.jar",
       "sha256": "b435c5ce3f7defca76c99a1e402b6f719011b83c86761cca342cb7ab93be38e2",
       "size": 509530
+    },
+    {
+      "path": "mods/FramedBlocksFabric-1.1.3-mc1.21.1.jar",
+      "url": "https://cursemaven.com/curse/maven/framedblocks-fabric-1744977/9629469/framedblocks-fabric-1744977-9629469.jar",
+      "sha256": "ed8884361993b35a6ae2e5294afb04e62e1e4cee426973b12f5423d5a2b3c5e2",
+      "size": 5354103
+    },
+    {
+      "path": "mods/chisels-and-bits-fabric-21.1.40.jar",
+      "url": "https://cursemaven.com/curse/maven/chisels-bits-for-fabric-561059/9455172/chisels-bits-for-fabric-561059-9455172.jar",
+      "sha256": "787c53650e21e3f1bd64fc1e0ac3d4d0f99205645e2cfb08cec9bc4a6f0ae1e4",
+      "size": 2940534
+    },
+    {
+      "path": "mods/block_variants-1.21.1-6.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/mjzL9n6c/versions/FoEC4xbN/block_variants-1.21.1-6.1.2.jar",
+      "sha256": "60367f90346504e944f58c0a1be79fa8556322085199f0567844913e70d50333",
+      "size": 1563526
+    },
+    {
+      "path": "mods/irons_spellbooks-1.21.1-3.16.4.jar",
+      "url": "https://cdn.modrinth.com/data/s4OWxYQQ/versions/Gzh2DpBL/irons_spellbooks-1.21.1-3.16.4.jar",
+      "sha256": "c4db1ace9dc8b7440e53186c1f481d967af23a936abbcca372f6317cd354f9fd",
+      "size": 13900016
+    },
+    {
+      "path": "mods/ametrin-1.21.1-1.2.3.jar",
+      "size": 172988,
+      "url": "https://cdn.modrinth.com/data/MDff90bf/versions/NmNgA0OX/ametrin-1.21.1-1.2.3.jar",
+      "sha256": "47d17e5f8af7618d12c67ca65389bdc30c63cecf6e6a07040a6446df33bda701"
+    },
+    {
+      "path": "mods/player-animation-lib-forge-2.0.4+1.21.1.jar",
+      "size": 203149,
+      "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar",
+      "sha256": "dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92"
+    },
+    {
+      "path": "mods/irons_lib-1.21.1-2.4.0.jar",
+      "size": 490515,
+      "url": "https://cdn.modrinth.com/data/9nfaJPtX/versions/26w23ufT/irons_lib-1.21.1-2.4.0.jar",
+      "sha256": "bb283384114f1f872b982b2abceed073e69eb345451af2b14a966a532662a3cd"
+    },
+    {
+      "path": "mods/ars_n_spells-3.3.5.jar",
+      "size": 2325760,
+      "url": "https://cdn.modrinth.com/data/NlMT8pQt/versions/5OeZngO7/ars_n_spells-3.3.5.jar",
+      "sha256": "652b0a355818a8b61e1b481972ea080773d67d6865c5bccf2c69cac79d057ceb"
+    },
+    {
+      "path": "mods/astral-framed-tank-compat-0.1.0.jar",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/download/astral-framed-tank-compat-0.1.0.jar",
+      "sha256": "74d9fd651385e04edb222a14eea0e442825b83caea2f586b51b1dd3b1f2e9dce",
+      "size": 2101
     }
   ],
   "launcher": {
