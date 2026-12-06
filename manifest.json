@@ -1,9 +1,9 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.20.0",
+  "packVersion": "0.20.1",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
-  "notice": "2.0 업데이트\n\n- FramedBlocks, Chisels & Bits, Block Variants 건축 모드 추가\n- Iron’s Spells ’n Spellbooks 및 Ars 연동 추가\n- 새 모드 한글 번역과 블록 탭 구매 전용 품목 631개 추가",
+  "notice": "2.0.1 유물 업데이트\n\n- 중복 유물을 분해해 같은 종류의 랭크 포인트를 얻을 수 있습니다.\n- 기존 유물의 레벨, 랭크, 경험치는 유지됩니다. 수동 능력 강화 포인트는 폐지되며 능력치가 다시 계산됩니다.",
   "javaArgs": "-Xmx6G -Xms2G",
   "server": {
     "name": "SSTEAM 서버",
@@ -151,10 +151,10 @@
       "size": 309410
     },
     {
-      "path": "mods/OctoLib-FABRIC-0.6.3.2-1.21.jar",
-      "url": "https://cdn.modrinth.com/data/RH2KUdKJ/versions/auboAQ8R/OctoLib-FABRIC-0.6.3.2%2B1.21.jar",
-      "sha256": "e4745a8a85e204d1a01d7552d81140ab7f4773f67548ef7f9d6b2ceaf6338e87",
-      "size": 544627
+      "path": "mods/OctoLib-FABRIC-0.6.3.3-1.21.jar",
+      "url": "https://cursemaven.com/curse/maven/shatterbyte-lib-916747/9809318/shatterbyte-lib-916747-9809318.jar",
+      "sha256": "5e2a27c5d0a038096cf2c6a4efaf3e206b45b58701eb7c616663040ab1cfcc43",
+      "size": 545017
     },
     {
       "path": "mods/RusticDelightRefabricated-1.1.2-1.21.jar",
@@ -680,10 +680,10 @@
       "size": 11723
     },
     {
-      "path": "mods/relics-1.21.1-0.12.11.jar",
-      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/auto/mods/relics-1.21.1-0.12.11.jar",
-      "sha256": "67f5ff3e4feb7e00b62bf276e79ae5721b047bf21d89ad73dcd82e48c7ba0b74",
-      "size": 5124096
+      "path": "mods/relics-1.21.1-0.12.12.jar",
+      "url": "https://cursemaven.com/curse/maven/relics-mod-445274/9916916/relics-mod-445274-9916916.jar",
+      "sha256": "a700ea7a9f048a248289bdb8620c2872327761ca120c3d78928a927e2ab2d500",
+      "size": 5371563
     },
     {
       "path": "mods/rrls-5.0.10+mc1.21.1-fabric.jar",
