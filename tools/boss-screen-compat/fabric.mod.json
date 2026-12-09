@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"astral_boss_screen_compat","version":"0.1.0","name":"Astral Boss Screen Compatibility","environment":"client","depends":{"minecraft":"1.21.1"},"mixins":["astral-boss-screen.mixins.json"]}

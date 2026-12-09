@@ -1,9 +1,9 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.20.4",
+  "packVersion": "0.20.5",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
-  "notice": "2.0.4 유물 화면 호환 패치\n\n- 반사 목걸이를 착용한 캐릭터를 그릴 때 게임이 종료되던 문제를 수정했습니다.\n- 런처 업데이트 후 마인크래프트를 다시 실행해 주세요.",
+  "notice": "2.0.5 충돌 수정 패치\n\n- 프레이밍 톱(Framing Saw)에 아이템을 넣을 때 게임이 종료되던 문제를 수정했습니다.\n- 보스 정보 화면(게부라 등)을 열 때 게임이 종료되던 문제를 수정했습니다.\n- 런처 업데이트 후 마인크래프트를 다시 실행해 주세요.",
   "javaArgs": "-Xmx6G -Xms2G",
   "server": {
     "name": "SSTEAM 서버",
@@ -966,6 +966,19 @@
       "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/download/astral-relic-necklace-render-compat-0.1.0.jar",
       "sha256": "c932179121453dc5500755a36e33d94952d7a420cfe0a5c1be7b8a5e9e4d1635",
       "size": 3876
+    },
+    {
+      "path": "mods/astral-framed-saw-compat-0.1.0.jar",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/download/astral-framed-saw-compat-0.1.0.jar",
+      "sha256": "edf7527518a7b253ea449c5b9016e8acfc45d9109ff15b15e00b862d7cabf87e",
+      "size": 1932
+    },
+    {
+      "path": "mods/astral-boss-screen-compat-0.1.0.jar",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/download/astral-boss-screen-compat-0.1.0.jar",
+      "sha256": "ad9077d20b10615cd7a90fdb893ed49d53f429de4a5508d98b504e13df42af3d",
+      "size": 2528,
+      "side": "client"
     }
   ],
   "launcher": {

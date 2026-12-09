@@ -1,0 +1,1 @@
+{"required":false,"minVersion":"0.8","package":"dev.astral.framedsaw.mixin","compatibilityLevel":"JAVA_21","mixins":["FrameCrafterContainerMixin"]}

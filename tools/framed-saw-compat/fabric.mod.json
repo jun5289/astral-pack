@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"astral_framed_saw_compat","version":"0.1.0","name":"Astral Framed Saw Compatibility","environment":"*","depends":{"minecraft":"1.21.1"},"mixins":["astral-framed-saw.mixins.json"]}
