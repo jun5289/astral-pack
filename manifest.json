@@ -1,9 +1,9 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.20.5",
+  "packVersion": "0.20.6",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
-  "notice": "2.0.5 충돌 수정 패치\n\n- 프레이밍 톱(Framing Saw)에 아이템을 넣을 때 게임이 종료되던 문제를 수정했습니다.\n- 보스 정보 화면(게부라 등)을 열 때 게임이 종료되던 문제를 수정했습니다.\n- 런처 업데이트 후 마인크래프트를 다시 실행해 주세요.",
+  "notice": "2.0.6 장비 편의성 업데이트\n\n- 방어구 프리셋 3종 저장 및 교체 기능 추가\n- 겉날개 전용 슬롯으로 갑옷과 함께 착용할 수 있습니다.",
   "javaArgs": "-Xmx6G -Xms2G",
   "server": {
     "name": "SSTEAM 서버",
@@ -979,6 +979,18 @@
       "sha256": "ad9077d20b10615cd7a90fdb893ed49d53f429de4a5508d98b504e13df42af3d",
       "size": 2528,
       "side": "client"
+    },
+    {
+      "path": "mods/armor-loadout-1.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/ljXrMEmG/versions/wkmxFbF7/armor-loadout-1.0.0.jar",
+      "sha256": "b08f10765126fd30f1792ad87740898e88c6c9264230ddfd22184ee5ee681878",
+      "size": 22495
+    },
+    {
+      "path": "mods/elytrabackslot-1.0.0-Fabric-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/P3wNrKa3/versions/Ttafle2I/elytrabackslot-1.0.0-Fabric-1.21.1.jar",
+      "sha256": "cb927b0344da8da595ebc0c7e3d9c913d7525b467a318c5e580526f2ab4d9ed8",
+      "size": 21083
     }
   ],
   "launcher": {
