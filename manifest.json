@@ -1,9 +1,9 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.21.0",
+  "packVersion": "0.21.1",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
-  "notice": "2.1 차원·마법 콘텐츠 업데이트\n\n- 황혼의 숲 및 Twilight Endgame 추가\n- Spiral Abyss 심연 던전 추가\n- Thaumaturge 마법·연구·주입 제작 추가\n- Cult of Azazel 보스 콘텐츠 추가\n- 신규 모드 한국어 번역 추가\n- 마법 연구 데이터 동기화 및 크래시 호환성 수정\n- 상점 구매·판매 유지 및 경제 우회 조합법 제한\n- 황혼의 숲 역조합대 비활성화 (경제 안정성)\n- 로딩 화면 모드 RRLS와 인벤토리 정렬의 시작 충돌 방지를 위해 RRLS 제외",
+  "notice": "2.1.1 장비 프리셋 RS 연동 (시범 적용)\n\n- 기존 Armor Loadout 프리셋 및 단축키 유지\n- 일반 및 무선 제작 단말기에서 저장된 장비를 자동으로 출고, 기존 장비를 반환\n- 인챈트, 내구도 데이터 구분 및 거리·전력·권한 확인\n- 무선 단말기를 인벤토리/보조손에 두고 프리셋을 다시 저장하면 연동 활성화\n- 보관 공간 부족, 장비 없음, 귀속 저주일 때 안전하게 교체 취소\n\n2.1 차원·마법 콘텐츠 업데이트\n\n- 황혼의 숲 및 Twilight Endgame 추가\n- Spiral Abyss 심연 던전 추가\n- Thaumaturge 마법·연구·주입 제작 추가\n- Cult of Azazel 보스 콘텐츠 추가\n- 신규 모드 한국어 번역 추가\n- 마법 연구 데이터 동기화 및 크래시 호환성 수정\n- 상점 구매·판매 유지 및 경제 우회 조합법 제한\n- 황혼의 숲 역조합대 비활성화 (경제 안정성)\n- 로딩 화면 모드 RRLS와 인벤토리 정렬의 시작 충돌 방지를 위해 RRLS 제외",
   "javaArgs": "-Xmx6G -Xms2G",
   "server": {
     "name": "SSTEAM 서버",
@@ -1020,6 +1020,12 @@
       "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/download/ssteam-economy-guard-1.0.7.jar",
       "sha256": "23265acf08989db9ed3cf12683810dd1d79f5ac3513db6c7617f2290201b76bd",
       "size": 93511
+    },
+    {
+      "path": "mods/astral-rs-armor-addon-0.1.0-dev.jar",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/download/astral-rs-armor-addon-0.1.0-dev.jar",
+      "sha256": "fa7fbddf3c41ec823d7b56f160ffe8d0dd79383cc6a638be24c3e4f7deb67a7f",
+      "size": 16942
     }
   ],
   "launcher": {
