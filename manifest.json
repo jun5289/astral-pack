@@ -1,9 +1,9 @@
 {
   "packName": "ASTRAL CLASS",
-  "packVersion": "0.20.6",
+  "packVersion": "0.21.0",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
-  "notice": "2.0.6 장비 편의성 업데이트\n\n- 방어구 프리셋 3종 저장 및 교체 기능 추가\n- 겉날개 전용 슬롯으로 갑옷과 함께 착용할 수 있습니다.",
+  "notice": "2.1 차원·마법 콘텐츠 업데이트\n\n- 황혼의 숲 및 Twilight Endgame 추가\n- Spiral Abyss 심연 던전 추가\n- Thaumaturge 마법·연구·주입 제작 추가\n- Cult of Azazel 보스 콘텐츠 추가\n- 신규 모드 한국어 번역 추가\n- 마법 연구 데이터 동기화 및 크래시 호환성 수정\n- 상점 구매·판매 유지 및 경제 우회 조합법 제한\n- 황혼의 숲 역조합대 비활성화 (경제 안정성)\n- 로딩 화면 모드 RRLS와 인벤토리 정렬의 시작 충돌 방지를 위해 RRLS 제외",
   "javaArgs": "-Xmx6G -Xms2G",
   "server": {
     "name": "SSTEAM 서버",
@@ -686,13 +686,6 @@
       "size": 5371563
     },
     {
-      "path": "mods/rrls-5.0.10+mc1.21.1-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/ZP7xHXtw/versions/FDyKvCJ2/rrls-5.0.10%2Bmc1.21.1-fabric.jar",
-      "sha256": "76d5356651c11107b9c223d01075b0b24bce4a2ff378f06ccd23a5e603d66929",
-      "size": 172463,
-      "side": "client"
-    },
-    {
       "path": "mods/rsinfinitybooster-fabric-2.0.0+mc1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/Sjzdj2cy/versions/si4d8apJ/rsinfinitybooster-fabric-2.0.0%2Bmc1.21.1.jar",
       "sha256": "350018252e18618b59da979478fcab86bc8b0baaa451480d22cc743e7f0b9ce7",
@@ -734,12 +727,6 @@
       "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/auto/mods/ssteam-connection-guard-1.0.0.jar",
       "sha256": "98add1b2aadd94c777c489a7f5cae604e213f95dc8f673768a484b1628f336d7",
       "size": 9568
-    },
-    {
-      "path": "mods/ssteam-economy-guard-1.0.4.jar",
-      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/auto/mods/ssteam-economy-guard-1.0.4.jar",
-      "sha256": "8a0af1c3c577597f7d52abb3408fe92a4547149959e7791113e4574a9acb5a1e",
-      "size": 87205
     },
     {
       "path": "mods/ssteam-food-compat-0.9.0.jar",
@@ -991,6 +978,48 @@
       "url": "https://cdn.modrinth.com/data/P3wNrKa3/versions/Ttafle2I/elytrabackslot-1.0.0-Fabric-1.21.1.jar",
       "sha256": "cb927b0344da8da595ebc0c7e3d9c913d7525b467a318c5e580526f2ab4d9ed8",
       "size": 21083
+    },
+    {
+      "path": "mods/cultofazazelneoforge-1.1.4.12.jar",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/download/cultofazazelneoforge-1.1.4.12.jar",
+      "sha256": "e633ff5fd6ecf5dd36eccfdddb8ded606fbb33ba3ea9e5730f11446b18aa351a",
+      "size": 10920502
+    },
+    {
+      "path": "mods/lithostitched-1.8.1-fabric-21.1.jar",
+      "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/GZFp8lnS/lithostitched-1.8.1-fabric-21.1.jar",
+      "sha256": "04980f7e667032fc89c61c4c264565c1564b2808c57da52dcfe427fea1fee1d1",
+      "size": 1015426
+    },
+    {
+      "path": "mods/SpiralAbyss-fabric-1.21.1-2.0.8.jar",
+      "url": "https://mediafilez.forgecdn.net/files/9887/312/SpiralAbyss-fabric-1.21.1-2.0.8.jar",
+      "sha256": "eafb2de90da80939981c4ca2f61a5b526a50e2ab4289c493a877f1dcb0a6328d",
+      "size": 16167534
+    },
+    {
+      "path": "mods/thaumaturge-1.21.1-NeoForge-1.1.1.jar",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/download/thaumaturge-1.21.1-NeoForge-1.1.1.jar",
+      "sha256": "ed8c59e25c072ab1454b845e5e4bee467944c05bcbb195458d13946b803f9a02",
+      "size": 34159916
+    },
+    {
+      "path": "mods/TwilightEndgame-1.0.0-1.21.1.jar",
+      "url": "https://mediafilez.forgecdn.net/files/9374/726/TwilightEndgame-1.0.0-1.21.1.jar",
+      "sha256": "248bd03c40a9f8d09ec7a202c745afe9e2885e79d85f21581e08fdda8f1a8bbe",
+      "size": 118305
+    },
+    {
+      "path": "mods/twilightforest-fabric-1.21.1-4.8.796.jar",
+      "url": "https://mediafilez.forgecdn.net/files/9348/759/twilightforest-fabric-1.21.1-4.8.796.jar",
+      "sha256": "468c92b0186bda023ce701368afc3d6143fade4f5d3aad8691dbbf72fbb18f61",
+      "size": 30864070
+    },
+    {
+      "path": "mods/ssteam-economy-guard-1.0.7.jar",
+      "url": "https://raw.githubusercontent.com/jun5289/astral-pack/compat-0.17.11/download/ssteam-economy-guard-1.0.7.jar",
+      "sha256": "23265acf08989db9ed3cf12683810dd1d79f5ac3513db6c7617f2290201b76bd",
+      "size": 93511
     }
   ],
   "launcher": {
